@@ -19415,14 +19415,6 @@
       "bbs_code": "31"
     },
     {
-      "id": "68f9b847028064e9c665a2d1",
-      "parent_id": "68f9b847028064e9c6659935",
-      "title_en": "paschim alirgaon union",
-      "title_bn": "পশ্চিম আলীরগাঁও ইউনিয়ন",
-      "cluster_id": 14,
-      "bbs_code": "42"
-    },
-    {
       "id": "68f9b847028064e9c665a32d",
       "parent_id": "68f9b847028064e9c6659935",
       "title_en": "Paschim Alirgaon Union",
@@ -38651,14 +38643,6 @@
       "parent_id": "68ff07a47baaf8888f048dd1",
       "title_en": "Mirzarchar Union",
       "title_bn": "মির্জারচর ইউনিয়ন",
-      "cluster_id": 10,
-      "bbs_code": "61"
-    },
-    {
-      "id": "68ff07a47baaf8888f0491a7",
-      "parent_id": "68ff07a47baaf8888f048dd1",
-      "title_en": "Mirzapur Union",
-      "title_bn": "মির্জারচর ইউনিয়ন",
       "cluster_id": 10,
       "bbs_code": "61"
     },
