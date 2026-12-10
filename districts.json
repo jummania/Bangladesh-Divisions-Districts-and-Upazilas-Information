@@ -1,0 +1,642 @@
+[
+  {
+    "id": 1,
+    "division_id": 2,
+    "name_en": "Chattogram District",
+    "name_bn": "চট্টগ্রাম জেলা",
+    "formed_year": 1666,
+    "bbs_code": 15,
+    "latitude": "22.35685100",
+    "longitude": "91.78318190"
+  },
+  {
+    "id": 2,
+    "division_id": 7,
+    "name_en": "Rangpur District",
+    "name_bn": "রংপুর জেলা",
+    "formed_year": 1769,
+    "bbs_code": 85,
+    "latitude": "25.74389160",
+    "longitude": "89.27522700"
+  },
+  {
+    "id": 3,
+    "division_id": 1,
+    "name_en": "Dhaka District",
+    "name_bn": "ঢাকা জেলা",
+    "formed_year": 1772,
+    "bbs_code": 26,
+    "latitude": "23.81033200",
+    "longitude": "90.41251810"
+  },
+  {
+    "id": 4,
+    "division_id": 3,
+    "name_en": "Rajshahi District",
+    "name_bn": "রাজশাহী জেলা",
+    "formed_year": 1772,
+    "bbs_code": 81,
+    "latitude": "24.36358860",
+    "longitude": "88.62413510"
+  },
+  {
+    "id": 5,
+    "division_id": 4,
+    "name_en": "Jashore District",
+    "name_bn": "যশোর জেলা",
+    "formed_year": 1781,
+    "bbs_code": 41,
+    "latitude": "23.16340140",
+    "longitude": "89.21816640"
+  },
+  {
+    "id": 6,
+    "division_id": 6,
+    "name_en": "Sylhet District",
+    "name_bn": "সিলেট জেলা",
+    "formed_year": 1782,
+    "bbs_code": 91,
+    "latitude": "24.89492940",
+    "longitude": "91.86870630"
+  },
+  {
+    "id": 7,
+    "division_id": 1,
+    "name_en": "Faridpur District",
+    "name_bn": "ফরিদপুর জেলা",
+    "formed_year": 1786,
+    "bbs_code": 29,
+    "latitude": "23.54239190",
+    "longitude": "89.63089210"
+  },
+  {
+    "id": 8,
+    "division_id": 7,
+    "name_en": "Dinajpur District",
+    "name_bn": "দিনাজপুর জেলা",
+    "formed_year": 1786,
+    "bbs_code": 27,
+    "latitude": "25.62791230",
+    "longitude": "88.63317580"
+  },
+  {
+    "id": 9,
+    "division_id": 8,
+    "name_en": "Mymensingh District",
+    "name_bn": "ময়মনসিংহ জেলা",
+    "formed_year": 1787,
+    "bbs_code": 61,
+    "latitude": "24.74714920",
+    "longitude": "90.42027340"
+  },
+  {
+    "id": 10,
+    "division_id": 2,
+    "name_en": "Cumilla District",
+    "name_bn": "কুমিল্লা জেলা",
+    "formed_year": 1790,
+    "bbs_code": 19,
+    "latitude": "23.46065740",
+    "longitude": "91.18090650"
+  },
+  {
+    "id": 11,
+    "division_id": 5,
+    "name_en": "Barishal District",
+    "name_bn": "বরিশাল জেলা",
+    "formed_year": 1797,
+    "bbs_code": 6,
+    "latitude": "22.70100210",
+    "longitude": "90.35345110"
+  },
+  {
+    "id": 12,
+    "division_id": 2,
+    "name_en": "Noakhali District",
+    "name_bn": "নোয়াখালী জেলা",
+    "formed_year": 1821,
+    "bbs_code": 75,
+    "latitude": "22.87237890",
+    "longitude": "91.09731840"
+  },
+  {
+    "id": 13,
+    "division_id": 3,
+    "name_en": "Bogura District",
+    "name_bn": "বগুড়া জেলা",
+    "formed_year": 1821,
+    "bbs_code": 10,
+    "latitude": "24.84807800",
+    "longitude": "89.37296330"
+  },
+  {
+    "id": 14,
+    "division_id": 3,
+    "name_en": "Pabna District",
+    "name_bn": "পাবনা জেলা",
+    "formed_year": 1832,
+    "bbs_code": 76,
+    "latitude": "24.01285630",
+    "longitude": "89.25905720"
+  },
+  {
+    "id": 15,
+    "division_id": 4,
+    "name_en": "Khulna District",
+    "name_bn": "খুলনা জেলা",
+    "formed_year": 1882,
+    "bbs_code": 47,
+    "latitude": "22.84564100",
+    "longitude": "89.54032790"
+  },
+  {
+    "id": 16,
+    "division_id": 4,
+    "name_en": "Kushtia District",
+    "name_bn": "কুষ্টিয়া জেলা",
+    "formed_year": 1947,
+    "bbs_code": 50,
+    "latitude": "23.89069950",
+    "longitude": "89.10993680"
+  },
+  {
+    "id": 17,
+    "division_id": 1,
+    "name_en": "Tangail District",
+    "name_bn": "টাঙ্গাইল জেলা",
+    "formed_year": 1969,
+    "bbs_code": 93,
+    "latitude": "24.39174270",
+    "longitude": "89.99482570"
+  },
+  {
+    "id": 18,
+    "division_id": 5,
+    "name_en": "Patuakhali District",
+    "name_bn": "পটুয়াখালী জেলা",
+    "formed_year": 1969,
+    "bbs_code": 78,
+    "latitude": "22.22486320",
+    "longitude": "90.45475030"
+  },
+  {
+    "id": 19,
+    "division_id": 8,
+    "name_en": "Jamalpur District",
+    "name_bn": "জামালপুর জেলা",
+    "formed_year": 1978,
+    "bbs_code": 39,
+    "latitude": "25.08309260",
+    "longitude": "89.78532180"
+  },
+  {
+    "id": 20,
+    "division_id": 2,
+    "name_en": "Bandarban District",
+    "name_bn": "বান্দরবান জেলা",
+    "formed_year": 1981,
+    "bbs_code": 3,
+    "latitude": "21.83110020",
+    "longitude": "92.36863210"
+  },
+  {
+    "id": 21,
+    "division_id": 2,
+    "name_en": "Khagrachari District",
+    "name_bn": "খাগড়াছড়ি জেলা",
+    "formed_year": 1983,
+    "bbs_code": 46,
+    "latitude": "23.13217510",
+    "longitude": "91.94902100"
+  },
+  {
+    "id": 22,
+    "division_id": 2,
+    "name_en": "Rangamati District",
+    "name_bn": "রাঙ্গামাটি পার্বত্য জেলা",
+    "formed_year": 1983,
+    "bbs_code": 84,
+    "latitude": "22.65734980",
+    "longitude": "92.17327080"
+  },
+  {
+    "id": 23,
+    "division_id": 1,
+    "name_en": "Gazipur District",
+    "name_bn": "গাজীপুর জেলা",
+    "formed_year": 1984,
+    "bbs_code": 33,
+    "latitude": "23.99994050",
+    "longitude": "90.42027240"
+  },
+  {
+    "id": 24,
+    "division_id": 1,
+    "name_en": "Gopalganj District",
+    "name_bn": "গোপালগঞ্জ জেলা",
+    "formed_year": 1984,
+    "bbs_code": 35,
+    "latitude": "23.04881460",
+    "longitude": "89.88793040"
+  },
+  {
+    "id": 25,
+    "division_id": 1,
+    "name_en": "Kishoreganj District",
+    "name_bn": "কিশোরিগঞ্জ জেলা",
+    "formed_year": 1984,
+    "bbs_code": 48,
+    "latitude": "24.40349050",
+    "longitude": "90.77229740"
+  },
+  {
+    "id": 26,
+    "division_id": 1,
+    "name_en": "Madaripur District",
+    "name_bn": "মাদারীপুর জেলা",
+    "formed_year": 1984,
+    "bbs_code": 54,
+    "latitude": "23.23933460",
+    "longitude": "90.18696440"
+  },
+  {
+    "id": 27,
+    "division_id": 1,
+    "name_en": "Manikganj District",
+    "name_bn": "মানিকগঞ্জ জেলা",
+    "formed_year": 1984,
+    "bbs_code": 56,
+    "latitude": "23.86165120",
+    "longitude": "90.00032280"
+  },
+  {
+    "id": 28,
+    "division_id": 1,
+    "name_en": "Munshiganj District",
+    "name_bn": "মুন্সীগঞ্জ জেলা",
+    "formed_year": 1984,
+    "bbs_code": 59,
+    "latitude": "23.49809310",
+    "longitude": "90.41266210"
+  },
+  {
+    "id": 29,
+    "division_id": 1,
+    "name_en": "Narayanganj District",
+    "name_bn": "নারায়ণগঞ্জ জেলা",
+    "formed_year": 1984,
+    "bbs_code": 67,
+    "latitude": "23.63157430",
+    "longitude": "90.49743590"
+  },
+  {
+    "id": 30,
+    "division_id": 1,
+    "name_en": "Narsingdi District",
+    "name_bn": "নরসিংদী জেলা",
+    "formed_year": 1984,
+    "bbs_code": 68,
+    "latitude": "24.13437800",
+    "longitude": "90.78600570"
+  },
+  {
+    "id": 31,
+    "division_id": 1,
+    "name_en": "Rajbari District",
+    "name_bn": "রাজবাড়ী জেলা",
+    "formed_year": 1984,
+    "bbs_code": 82,
+    "latitude": "23.71513400",
+    "longitude": "89.58748190"
+  },
+  {
+    "id": 32,
+    "division_id": 1,
+    "name_en": "Shariatpur District",
+    "name_bn": "শরীয়তপুর জেলা",
+    "formed_year": 1984,
+    "bbs_code": 86,
+    "latitude": "23.24232140",
+    "longitude": "90.43477110"
+  },
+  {
+    "id": 33,
+    "division_id": 4,
+    "name_en": "Bagerhat District",
+    "name_bn": "বাগেরহাট জেলা",
+    "formed_year": 1984,
+    "bbs_code": 1,
+    "latitude": "22.66024360",
+    "longitude": "89.78954780"
+  },
+  {
+    "id": 34,
+    "division_id": 4,
+    "name_en": "Chuadanga District",
+    "name_bn": "চুয়াডাঙ্গা জেলা",
+    "formed_year": 1984,
+    "bbs_code": 18,
+    "latitude": "23.61605120",
+    "longitude": "88.82630060"
+  },
+  {
+    "id": 35,
+    "division_id": 4,
+    "name_en": "Jhenaidah District",
+    "name_bn": "ঝিনাইদহ জেলা",
+    "formed_year": 1984,
+    "bbs_code": 44,
+    "latitude": "23.54498730",
+    "longitude": "89.17260310"
+  },
+  {
+    "id": 36,
+    "division_id": 4,
+    "name_en": "Magura District",
+    "name_bn": "মাগুরা জেলা",
+    "formed_year": 1984,
+    "bbs_code": 55,
+    "latitude": "23.48546550",
+    "longitude": "89.41983050"
+  },
+  {
+    "id": 37,
+    "division_id": 4,
+    "name_en": "Meherpur District",
+    "name_bn": "মেহেরপুর জেলা",
+    "formed_year": 1984,
+    "bbs_code": 57,
+    "latitude": "23.80519910",
+    "longitude": "88.67235780"
+  },
+  {
+    "id": 38,
+    "division_id": 4,
+    "name_en": "Narail District",
+    "name_bn": "নড়াইল জেলা",
+    "formed_year": 1984,
+    "bbs_code": 65,
+    "latitude": "23.11629290",
+    "longitude": "89.58404040"
+  },
+  {
+    "id": 39,
+    "division_id": 4,
+    "name_en": "Satkhira District",
+    "name_bn": "সাতক্ষীরা জেলা",
+    "formed_year": 1984,
+    "bbs_code": 87,
+    "latitude": "22.31548120",
+    "longitude": "89.11145250"
+  },
+  {
+    "id": 40,
+    "division_id": 2,
+    "name_en": "Brahmanbaria District",
+    "name_bn": "ব্রাহ্মণবাড়িয়া জেলা",
+    "formed_year": 1984,
+    "bbs_code": 12,
+    "latitude": "23.96081810",
+    "longitude": "91.11150140"
+  },
+  {
+    "id": 41,
+    "division_id": 2,
+    "name_en": "Chandpur District",
+    "name_bn": "চাঁদপুর জেলা",
+    "formed_year": 1984,
+    "bbs_code": 13,
+    "latitude": "23.23209910",
+    "longitude": "90.66307500"
+  },
+  {
+    "id": 42,
+    "division_id": 2,
+    "name_en": "Coxsbazar District",
+    "name_bn": "কক্সবাজার জেলা",
+    "formed_year": 1984,
+    "bbs_code": 22,
+    "latitude": "21.42722830",
+    "longitude": "92.00580740"
+  },
+  {
+    "id": 43,
+    "division_id": 2,
+    "name_en": "Feni District",
+    "name_bn": "ফেনী জেলা",
+    "formed_year": 1984,
+    "bbs_code": 30,
+    "latitude": "22.94087840",
+    "longitude": "91.40666460"
+  },
+  {
+    "id": 44,
+    "division_id": 2,
+    "name_en": "Lakshmipur District",
+    "name_bn": "লক্ষ্মীপুর জেলা",
+    "formed_year": 1984,
+    "bbs_code": 51,
+    "latitude": "22.94467440",
+    "longitude": "90.82819070"
+  },
+  {
+    "id": 45,
+    "division_id": 3,
+    "name_en": "Joypurhat District",
+    "name_bn": "জয়পুরহাট জেলা",
+    "formed_year": 1984,
+    "bbs_code": 38,
+    "latitude": "25.09473490",
+    "longitude": "89.09449370"
+  },
+  {
+    "id": 46,
+    "division_id": 3,
+    "name_en": "Naogaon District",
+    "name_bn": "নওগাঁ জেলা",
+    "formed_year": 1984,
+    "bbs_code": 64,
+    "latitude": "24.91315970",
+    "longitude": "88.75309520"
+  },
+  {
+    "id": 47,
+    "division_id": 3,
+    "name_en": "Natore District",
+    "name_bn": "নাটোর জেলা",
+    "formed_year": 1984,
+    "bbs_code": 69,
+    "latitude": "24.41024300",
+    "longitude": "89.00761770"
+  },
+  {
+    "id": 48,
+    "division_id": 3,
+    "name_en": "Chapainawabganj District",
+    "name_bn": "চাঁপাইনবাবগঞ্জ জেলা",
+    "formed_year": 1984,
+    "bbs_code": 70,
+    "latitude": "24.74131110",
+    "longitude": "88.29120690"
+  },
+  {
+    "id": 49,
+    "division_id": 3,
+    "name_en": "Sirajganj District",
+    "name_bn": "সিরাজগঞ্জ জেলা",
+    "formed_year": 1984,
+    "bbs_code": 88,
+    "latitude": "24.31411150",
+    "longitude": "89.56996150"
+  },
+  {
+    "id": 50,
+    "division_id": 6,
+    "name_en": "Habiganj District",
+    "name_bn": "হবিগঞ্জ জেলা",
+    "formed_year": 1984,
+    "bbs_code": 36,
+    "latitude": "24.47712360",
+    "longitude": "91.45065650"
+  },
+  {
+    "id": 51,
+    "division_id": 6,
+    "name_en": "Moulvibazar District",
+    "name_bn": "মৌলভীবাজার জেলা",
+    "formed_year": 1984,
+    "bbs_code": 58,
+    "latitude": "24.30953440",
+    "longitude": "91.73149030"
+  },
+  {
+    "id": 52,
+    "division_id": 6,
+    "name_en": "Sunamganj District",
+    "name_bn": "সুনামগঞ্জ জেলা",
+    "formed_year": 1984,
+    "bbs_code": 90,
+    "latitude": "25.07145350",
+    "longitude": "91.39916270"
+  },
+  {
+    "id": 53,
+    "division_id": 7,
+    "name_en": "Gaibandha District",
+    "name_bn": "গাইবান্ধা জেলা",
+    "formed_year": 1984,
+    "bbs_code": 32,
+    "latitude": "25.32969280",
+    "longitude": "89.54296520"
+  },
+  {
+    "id": 54,
+    "division_id": 7,
+    "name_en": "Kurigram District",
+    "name_bn": "কুড়িগ্রাম জেলা",
+    "formed_year": 1984,
+    "bbs_code": 49,
+    "latitude": "25.80724140",
+    "longitude": "89.62947460"
+  },
+  {
+    "id": 55,
+    "division_id": 7,
+    "name_en": "Lalmonirhat District",
+    "name_bn": "লালমনিরহাট জেলা",
+    "formed_year": 1984,
+    "bbs_code": 52,
+    "latitude": "25.99233980",
+    "longitude": "89.28472510"
+  },
+  {
+    "id": 56,
+    "division_id": 7,
+    "name_en": "Nilphamari District",
+    "name_bn": "নীলফামারী জেলা",
+    "formed_year": 1984,
+    "bbs_code": 73,
+    "latitude": "25.84827980",
+    "longitude": "88.94141340"
+  },
+  {
+    "id": 57,
+    "division_id": 7,
+    "name_en": "Panchagarh District",
+    "name_bn": "পঞ্চগড় জেলা",
+    "formed_year": 1984,
+    "bbs_code": 77,
+    "latitude": "26.27087050",
+    "longitude": "88.59517510"
+  },
+  {
+    "id": 58,
+    "division_id": 7,
+    "name_en": "Thakurgaon District",
+    "name_bn": "ঠাকুরগাঁও জেলা",
+    "formed_year": 1984,
+    "bbs_code": 94,
+    "latitude": "26.04183920",
+    "longitude": "88.42826160"
+  },
+  {
+    "id": 59,
+    "division_id": 8,
+    "name_en": "Netrokona District",
+    "name_bn": "নেত্রকোণা জেলা",
+    "formed_year": 1984,
+    "bbs_code": 72,
+    "latitude": "24.81032840",
+    "longitude": "90.86564150"
+  },
+  {
+    "id": 60,
+    "division_id": 8,
+    "name_en": "Sherpur District",
+    "name_bn": "শেরপুর জেলা",
+    "formed_year": 1984,
+    "bbs_code": 89,
+    "latitude": "25.07462350",
+    "longitude": "90.14949040"
+  },
+  {
+    "id": 61,
+    "division_id": 5,
+    "name_en": "Barguna District",
+    "name_bn": "বরগুনা জেলা",
+    "formed_year": 1984,
+    "bbs_code": 4,
+    "latitude": "22.09529150",
+    "longitude": "90.11206960"
+  },
+  {
+    "id": 62,
+    "division_id": 5,
+    "name_en": "Bhola District",
+    "name_bn": "ভোলা জেলা",
+    "formed_year": 1984,
+    "bbs_code": 9,
+    "latitude": "22.17853150",
+    "longitude": "90.71010230"
+  },
+  {
+    "id": 63,
+    "division_id": 5,
+    "name_en": "Jhalakathi District",
+    "name_bn": "ঝালকাঠি জেলা",
+    "formed_year": 1984,
+    "bbs_code": 42,
+    "latitude": "22.57208000",
+    "longitude": "90.18696440"
+  },
+  {
+    "id": 64,
+    "division_id": 5,
+    "name_en": "Pirojpur District",
+    "name_bn": "পিরোজপুর জেলা",
+    "formed_year": 1984,
+    "bbs_code": 79,
+    "latitude": "22.57907440",
+    "longitude": "89.97592640"
+  }
+]
