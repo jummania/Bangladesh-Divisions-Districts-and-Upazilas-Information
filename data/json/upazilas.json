@@ -4,4023 +4,5029 @@
     "district_id": 1,
     "name_en": "Anwara Upazila",
     "name_bn": "আনোয়ারা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 4
+    "bbs_code": 4,
+    "latitude": 22.2167,
+    "longitude": 91.9111,
+    "formed_year": 1982
   },
   {
     "id": 2,
     "district_id": 1,
     "name_en": "Banshkhali Upazila",
     "name_bn": "বাঁশখালী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 8
+    "bbs_code": 8,
+    "latitude": 22.0485,
+    "longitude": 91.9416,
+    "formed_year": 1983
   },
   {
     "id": 3,
     "district_id": 1,
     "name_en": "Boalkhali Upazila",
     "name_bn": "বোয়ালখালী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 12
+    "bbs_code": 12,
+    "latitude": 22.3778,
+    "longitude": 91.9208,
+    "formed_year": 1983
   },
   {
     "id": 4,
     "district_id": 1,
     "name_en": "Chandanaish Upazila",
     "name_bn": "চন্দনাইশ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 18
+    "bbs_code": 18,
+    "latitude": 22.2111,
+    "longitude": 92.0417,
+    "formed_year": 1983
   },
   {
     "id": 5,
     "district_id": 1,
     "name_en": "Fatikchhari Upazila",
     "name_bn": "ফটিকছড়ি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 33
+    "bbs_code": 33,
+    "latitude": 22.684,
+    "longitude": 91.7893,
+    "formed_year": 1980
   },
   {
     "id": 6,
     "district_id": 1,
     "name_en": "Hathazari Upazila",
     "name_bn": "হাটহাজারী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 37
+    "bbs_code": 37,
+    "latitude": 22.5083,
+    "longitude": 91.8083,
+    "formed_year": 1983
   },
   {
     "id": 7,
     "district_id": 1,
     "name_en": "Lohagara Upazila",
     "name_bn": "লোহাগাড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 8,
     "district_id": 1,
     "name_en": "Mirsharai Upazila",
     "name_bn": "মীরসরাই উপজেলা",
-    "formed_year": null,
-    "bbs_code": 53
+    "bbs_code": 53,
+    "latitude": 22.7717,
+    "longitude": 91.575,
+    "formed_year": 1983
   },
   {
     "id": 9,
     "district_id": 1,
     "name_en": "Patiya Upazila",
     "name_bn": "পটিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 61
+    "bbs_code": 61,
+    "latitude": 22.3,
+    "longitude": 91.9833,
+    "formed_year": 1983
   },
   {
     "id": 10,
     "district_id": 1,
     "name_en": "Rangunia Upazila",
     "name_bn": "রাঙ্গুনিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 70
+    "bbs_code": 70,
+    "latitude": 22.467,
+    "longitude": 92.083,
+    "formed_year": 1983
   },
   {
     "id": 11,
     "district_id": 1,
     "name_en": "Raozan Upazila",
     "name_bn": "রাউজান উপজেলা",
-    "formed_year": null,
-    "bbs_code": 74
+    "bbs_code": 74,
+    "latitude": 22.533,
+    "longitude": 91.933,
+    "formed_year": 1984
   },
   {
     "id": 12,
     "district_id": 1,
     "name_en": "Sandwip Upazila",
     "name_bn": "সন্দ্বীপ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 78
+    "bbs_code": 78,
+    "latitude": 22.4833,
+    "longitude": 91.4417,
+    "formed_year": 1984
   },
   {
     "id": 13,
     "district_id": 1,
     "name_en": "Satkania Upazila",
     "name_bn": "সাতকানিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 82
+    "bbs_code": 82,
+    "latitude": 22.1033,
+    "longitude": 92.0806,
+    "formed_year": 1983
   },
   {
     "id": 14,
     "district_id": 1,
     "name_en": "Sitakunda Upazila",
     "name_bn": "সীতাকুন্ড উপজেলা",
-    "formed_year": null,
-    "bbs_code": 86
+    "bbs_code": 86,
+    "latitude": 22.617,
+    "longitude": 91.6617,
+    "formed_year": 1983
   },
   {
     "id": 15,
     "district_id": 1,
     "name_en": "Karnafuli Upazila",
     "name_bn": "কর্ণফুলী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 39
+    "bbs_code": 39,
+    "latitude": 22.3,
+    "longitude": 91.9,
+    "formed_year": 2016
   },
   {
     "id": 16,
     "district_id": 1,
     "name_en": "Fatikchhari Uttar Upazila",
     "name_bn": "ফটিকছড়ি উত্তর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 34
+    "bbs_code": 34,
+    "latitude": 22.7483,
+    "longitude": 91.7383,
+    "formed_year": 2026
   },
   {
     "id": 17,
     "district_id": 2,
     "name_en": "Badargonj Upazila",
     "name_bn": "বদরগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 3
+    "bbs_code": 3,
+    "latitude": 25.667,
+    "longitude": 89.05,
+    "formed_year": 1983
   },
   {
     "id": 18,
     "district_id": 2,
     "name_en": "Kaunia Upazila",
     "name_bn": "কাউনিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 42
+    "bbs_code": 42,
+    "latitude": 25.7708,
+    "longitude": 89.4167,
+    "formed_year": 1983
   },
   {
     "id": 19,
     "district_id": 2,
     "name_en": "Rangpur Sadar Upazila",
     "name_bn": "রংপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 49
+    "bbs_code": 49,
+    "latitude": 25.7583,
+    "longitude": 89.2333,
+    "formed_year": 1984
   },
   {
     "id": 20,
     "district_id": 2,
     "name_en": "Mithapukur Upazila",
     "name_bn": "মিঠাপুকুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 58
+    "bbs_code": 58,
+    "latitude": 25.5417,
+    "longitude": 89.283,
+    "formed_year": 1984
   },
   {
     "id": 21,
     "district_id": 2,
     "name_en": "Pirgacha Upazila",
     "name_bn": "পীরগাছা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 73
+    "bbs_code": 73,
+    "latitude": 25.5806,
+    "longitude": 89.4,
+    "formed_year": 1983
   },
   {
     "id": 22,
     "district_id": 2,
     "name_en": "Pirgonj Upazila",
     "name_bn": "পীরগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 76
+    "bbs_code": 76,
+    "latitude": 25.415,
+    "longitude": 89.317,
+    "formed_year": 1983
   },
   {
     "id": 23,
     "district_id": 2,
     "name_en": "Taragonj Upazila",
     "name_bn": "তারাগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 92
+    "bbs_code": 92,
+    "latitude": 25.8111,
+    "longitude": 89.0167,
+    "formed_year": 1984
   },
   {
     "id": 24,
     "district_id": 2,
     "name_en": "Gangachara Upazila",
     "name_bn": "গংগাচড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 27
+    "bbs_code": 27,
+    "latitude": 25.85,
+    "longitude": 89.217,
+    "formed_year": 1984
   },
   {
     "id": 25,
     "district_id": 3,
     "name_en": "Dhamrai Upazila",
     "name_bn": "ধামরাই উপজেলা",
-    "formed_year": null,
-    "bbs_code": 14
+    "bbs_code": 14,
+    "latitude": 23.9083,
+    "longitude": 90.217,
+    "formed_year": 1985
   },
   {
     "id": 26,
     "district_id": 3,
     "name_en": "Dohar Upazila",
     "name_bn": "দোহার উপজেলা",
-    "formed_year": null,
-    "bbs_code": 18
+    "bbs_code": 18,
+    "latitude": 23.5958,
+    "longitude": 90.1222,
+    "formed_year": 1983
   },
   {
     "id": 27,
     "district_id": 3,
     "name_en": "Keraniganj Upazila",
     "name_bn": "কেরাণীগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 38
+    "bbs_code": 38,
+    "latitude": 23.683,
+    "longitude": 90.333,
+    "formed_year": 1983
   },
   {
     "id": 28,
     "district_id": 3,
     "name_en": "Nawabganj Upazila, Dhaka",
     "name_bn": "নবাবগঞ্জ উপজেলা, ঢাকা",
-    "formed_year": null,
-    "bbs_code": 62
+    "bbs_code": 62,
+    "latitude": 23.6667,
+    "longitude": 90.1667,
+    "formed_year": 1983
   },
   {
     "id": 29,
     "district_id": 3,
     "name_en": "Savar Upazila",
     "name_bn": "সাভার উপজেলা",
-    "formed_year": null,
-    "bbs_code": 72
+    "bbs_code": 72,
+    "latitude": 23.8583,
+    "longitude": 90.2667,
+    "formed_year": 1983
   },
   {
     "id": 30,
     "district_id": 4,
     "name_en": "Bagha Upazila",
     "name_bn": "বাঘা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 10
+    "bbs_code": 10,
+    "latitude": 24.1917,
+    "longitude": 88.8333,
+    "formed_year": 1983
   },
   {
     "id": 31,
     "district_id": 4,
     "name_en": "Bagmara Upazila",
     "name_bn": "বাগমারা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 12
+    "bbs_code": 12,
+    "latitude": 24.5633,
+    "longitude": 88.8083,
+    "formed_year": 1984
   },
   {
     "id": 32,
     "district_id": 4,
     "name_en": "Charghat Upazila",
     "name_bn": "চারঘাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 25
+    "bbs_code": 25,
+    "latitude": 24.283,
+    "longitude": 88.775,
+    "formed_year": 1983
   },
   {
     "id": 33,
     "district_id": 4,
     "name_en": "Durgapur Upazila",
     "name_bn": "দুর্গাপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 31
+    "bbs_code": 31,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 34,
     "district_id": 4,
     "name_en": "Godagari Upazila",
     "name_bn": "গোদাগাড়ী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 34
+    "bbs_code": 34,
+    "latitude": 24.467,
+    "longitude": 88.33,
+    "formed_year": 1984
   },
   {
     "id": 35,
     "district_id": 4,
     "name_en": "Mohonpur Upazila",
     "name_bn": "মোহনপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 53
+    "bbs_code": 53,
+    "latitude": 24.5639,
+    "longitude": 88.65,
+    "formed_year": 1983
   },
   {
     "id": 36,
     "district_id": 4,
     "name_en": "Paba Upazila",
     "name_bn": "পবা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 72
+    "bbs_code": 72,
+    "latitude": 24.4417,
+    "longitude": 88.6278,
+    "formed_year": 1983
   },
   {
     "id": 37,
     "district_id": 4,
     "name_en": "Puthia Upazila",
     "name_bn": "পুঠিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 82
+    "bbs_code": 82,
+    "latitude": 24.375,
+    "longitude": 88.85,
+    "formed_year": 1984
   },
   {
     "id": 38,
     "district_id": 4,
     "name_en": "Tanore Upazila",
     "name_bn": "তানোর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 24.6028,
+    "longitude": 88.5806,
+    "formed_year": 1983
   },
   {
     "id": 39,
     "district_id": 5,
     "name_en": "Abhaynagar Upazila",
     "name_bn": "অভয়নগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 4
+    "bbs_code": 4,
+    "latitude": 23.017,
+    "longitude": 89.433,
+    "formed_year": 1984
   },
   {
     "id": 40,
     "district_id": 5,
     "name_en": "Bagherpara Upazila",
     "name_bn": "বাঘারপাড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 9
+    "bbs_code": 9,
+    "latitude": 23.2167,
+    "longitude": 89.35,
+    "formed_year": 1983
   },
   {
     "id": 41,
     "district_id": 5,
     "name_en": "Chougachha Upazila",
     "name_bn": "চৌগাছা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 11
+    "bbs_code": 11,
+    "latitude": 23.2667,
+    "longitude": 89.025,
+    "formed_year": 1983
   },
   {
     "id": 42,
     "district_id": 5,
     "name_en": "Jhikargacha Upazila",
     "name_bn": "ঝিকরগাছা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 23
+    "bbs_code": 23,
+    "latitude": 23.1,
+    "longitude": 89.133,
+    "formed_year": 1983
   },
   {
     "id": 43,
     "district_id": 5,
     "name_en": "Keshabpur Upazila",
     "name_bn": "কেশবপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 38
+    "bbs_code": 38,
+    "latitude": 22.905,
+    "longitude": 89.567,
+    "formed_year": 1983
   },
   {
     "id": 44,
     "district_id": 5,
     "name_en": "Jessore Sadar Upazila",
     "name_bn": "যশোর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 23.1681,
+    "longitude": 89.2042,
+    "formed_year": 1984
   },
   {
     "id": 45,
     "district_id": 5,
     "name_en": "Manirampur Upazila",
     "name_bn": "মণিরামপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 61
+    "bbs_code": 61,
+    "latitude": 23.017,
+    "longitude": 89.233,
+    "formed_year": 1983
   },
   {
     "id": 46,
     "district_id": 5,
     "name_en": "Sharsha Upazila",
     "name_bn": "শার্শা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 90
+    "bbs_code": 90,
+    "latitude": 23.0744,
+    "longitude": 88.8667,
+    "formed_year": 1983
   },
   {
     "id": 47,
     "district_id": 6,
     "name_en": "Balaganj Upazila",
     "name_bn": "বালাগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 8
+    "bbs_code": 8,
+    "latitude": 24.6667,
+    "longitude": 91.8333,
+    "formed_year": 1982
   },
   {
     "id": 48,
     "district_id": 6,
     "name_en": "Beanibazar Upazila",
     "name_bn": "বিয়ানীবাজার উপজেলা",
-    "formed_year": null,
-    "bbs_code": 17
+    "bbs_code": 17,
+    "latitude": 24.825,
+    "longitude": 92.1625,
+    "formed_year": 1983
   },
   {
     "id": 49,
     "district_id": 6,
     "name_en": "Bishwanath Upazila",
     "name_bn": "বিশ্বনাথ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 20
+    "bbs_code": 20,
+    "latitude": 24.8083,
+    "longitude": 91.7639,
+    "formed_year": 1983
   },
   {
     "id": 50,
     "district_id": 6,
     "name_en": "Companiganj Upazila",
     "name_bn": "কোম্পানীগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 27
+    "bbs_code": 27,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 51,
     "district_id": 6,
     "name_en": "Dakshin Surma Upazila",
     "name_bn": "দক্ষিণ সুরমা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 31
+    "bbs_code": 31,
+    "latitude": 24.8194,
+    "longitude": 91.8764,
+    "formed_year": 2005
   },
   {
     "id": 52,
     "district_id": 6,
     "name_en": "Fenchuganj Upazila",
     "name_bn": "ফেঞ্চুগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 35
+    "bbs_code": 35,
+    "latitude": 24.7083,
+    "longitude": 91.9403,
+    "formed_year": 1980
   },
   {
     "id": 53,
     "district_id": 6,
     "name_en": "Golapganj Upazila",
     "name_bn": "গোলাপগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 38
+    "bbs_code": 38,
+    "latitude": 24.8469,
+    "longitude": 92.02,
+    "formed_year": 1983
   },
   {
     "id": 54,
     "district_id": 6,
     "name_en": "Gowainghat Upazila",
     "name_bn": "গোয়াইনঘাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 41
+    "bbs_code": 41,
+    "latitude": 25.1028,
+    "longitude": 91.8917,
+    "formed_year": 1983
   },
   {
     "id": 55,
     "district_id": 6,
     "name_en": "Jaintiapur Upazila",
     "name_bn": "জৈন্তাপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 53
+    "bbs_code": 53,
+    "latitude": 25.125,
+    "longitude": 92.117,
+    "formed_year": 1983
   },
   {
     "id": 56,
     "district_id": 6,
     "name_en": "Kanaighat Upazila",
     "name_bn": "কানাইঘাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 59
+    "bbs_code": 59,
+    "latitude": 25.017,
+    "longitude": 92.2467,
+    "formed_year": 1983
   },
   {
     "id": 57,
     "district_id": 6,
     "name_en": "Sylhet Sadar Upazila",
     "name_bn": "সিলেট সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 62
+    "bbs_code": 62,
+    "latitude": 24.8917,
+    "longitude": 91.8833,
+    "formed_year": 1983
   },
   {
     "id": 58,
     "district_id": 6,
     "name_en": "Zakiganj Upazila",
     "name_bn": "জকিগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 24.8778,
+    "longitude": 92.3722,
+    "formed_year": 1983
   },
   {
     "id": 59,
     "district_id": 6,
     "name_en": "Osmani Nagar Upazila",
     "name_bn": "ওসমানী নগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 95
+    "bbs_code": 95,
+    "latitude": 24.7151,
+    "longitude": 91.7456,
+    "formed_year": 2014
   },
   {
     "id": 60,
     "district_id": 7,
     "name_en": "Alfadanga Upazila",
     "name_bn": "আলফাডাঙ্গা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 3
+    "bbs_code": 3,
+    "latitude": 23.2833,
+    "longitude": 89.7167,
+    "formed_year": 1984
   },
   {
     "id": 61,
     "district_id": 7,
     "name_en": "Bhanga Upazila",
     "name_bn": "ভাঙ্গা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 10
+    "bbs_code": 10,
+    "latitude": 23.3833,
+    "longitude": 89.9833,
+    "formed_year": 1983
   },
   {
     "id": 62,
     "district_id": 7,
     "name_en": "Boalmari Upazila",
     "name_bn": "বোয়ালমারী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 18
+    "bbs_code": 18,
+    "latitude": 23.3917,
+    "longitude": 89.683,
+    "formed_year": 1983
   },
   {
     "id": 63,
     "district_id": 7,
     "name_en": "Charbhadrasan Upazila",
     "name_bn": "চরভদ্রাসন উপজেলা",
-    "formed_year": null,
-    "bbs_code": 21
+    "bbs_code": 21,
+    "latitude": 23.5583,
+    "longitude": 90.0833,
+    "formed_year": 1983
   },
   {
     "id": 64,
     "district_id": 7,
     "name_en": "Faridpur Sadar Upazila",
     "name_bn": "ফরিদপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 23.5958,
+    "longitude": 89.8306,
+    "formed_year": 1983
   },
   {
     "id": 65,
     "district_id": 7,
     "name_en": "Madhukhali Upazila",
     "name_bn": "মধুখালী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 56
+    "bbs_code": 56,
+    "latitude": 23.5417,
+    "longitude": 89.6306,
+    "formed_year": 1983
   },
   {
     "id": 66,
     "district_id": 7,
     "name_en": "Nagarkanda Upazila",
     "name_bn": "নগরকান্দা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 62
+    "bbs_code": 62,
+    "latitude": 23.4153,
+    "longitude": 89.8917,
+    "formed_year": 1984
   },
   {
     "id": 67,
     "district_id": 7,
     "name_en": "Sadarpur Upazila",
     "name_bn": "সদরপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 84
+    "bbs_code": 84,
+    "latitude": 23.4764,
+    "longitude": 90.0333,
+    "formed_year": 1984
   },
   {
     "id": 68,
     "district_id": 7,
     "name_en": "Saltha Upazila",
     "name_bn": "সালথা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 90
+    "bbs_code": 90,
+    "latitude": 23.406,
+    "longitude": 89.7943,
+    "formed_year": 2006
   },
   {
     "id": 69,
     "district_id": 8,
     "name_en": "Birampur Upazila",
     "name_bn": "বিরামপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 10
+    "bbs_code": 10,
+    "latitude": 25.3915,
+    "longitude": 88.9921,
+    "formed_year": 1983
   },
   {
     "id": 70,
     "district_id": 8,
     "name_en": "Birganj Upazila",
     "name_bn": "বীরগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 12
+    "bbs_code": 12,
+    "latitude": 26,
+    "longitude": 88.5833,
+    "formed_year": 1983
   },
   {
     "id": 71,
     "district_id": 8,
     "name_en": "Birol Upazila",
     "name_bn": "বিরল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 17
+    "bbs_code": 17,
+    "latitude": 25.6333,
+    "longitude": 88.5333,
+    "formed_year": 1984
   },
   {
     "id": 72,
     "district_id": 8,
     "name_en": "Bochaganj Upazila",
     "name_bn": "বোচাগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 21
+    "bbs_code": 21,
+    "latitude": 25.8,
+    "longitude": 88.4611,
+    "formed_year": 1984
   },
   {
     "id": 73,
     "district_id": 8,
     "name_en": "Chirirbandar Upazila",
     "name_bn": "চিরিরবন্দর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 30
+    "bbs_code": 30,
+    "latitude": 25.6625,
+    "longitude": 88.7833,
+    "formed_year": 1984
   },
   {
     "id": 74,
     "district_id": 8,
     "name_en": "Fulbari Upazila",
     "name_bn": "ফুলবাড়ী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 38
+    "bbs_code": 38,
+    "latitude": 25.5167,
+    "longitude": 88.8833,
+    "formed_year": 1984
   },
   {
     "id": 75,
     "district_id": 8,
     "name_en": "Ghoraghat Upazila",
     "name_bn": "ঘোড়াঘাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 43
+    "bbs_code": 43,
+    "latitude": 25.245,
+    "longitude": 89.217,
+    "formed_year": 1984
   },
   {
     "id": 76,
     "district_id": 8,
     "name_en": "Hakimpur Upazila",
     "name_bn": "হাকিমপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 25.2833,
+    "longitude": 89.0167,
+    "formed_year": 1984
   },
   {
     "id": 77,
     "district_id": 8,
     "name_en": "Kaharol Upazila",
     "name_bn": "কাহারোল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 56
+    "bbs_code": 56,
+    "latitude": 25.7917,
+    "longitude": 88.6,
+    "formed_year": 1984
   },
   {
     "id": 78,
     "district_id": 8,
     "name_en": "Khansama Upazila",
     "name_bn": "খানসামা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 60
+    "bbs_code": 60,
+    "latitude": 25.9278,
+    "longitude": 88.7333,
+    "formed_year": 1983
   },
   {
     "id": 79,
     "district_id": 8,
     "name_en": "Nawabganj Upazila",
     "name_bn": "নবাবগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 69
+    "bbs_code": 69,
+    "latitude": 25.4167,
+    "longitude": 89.0833,
+    "formed_year": 1983
   },
   {
     "id": 80,
     "district_id": 8,
     "name_en": "Parbatipur Upazila",
     "name_bn": "পার্বতীপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 77
+    "bbs_code": 77,
+    "latitude": 25.6533,
+    "longitude": 88.9155,
+    "formed_year": 1983
   },
   {
     "id": 81,
     "district_id": 8,
     "name_en": "Dinajpur Sadar Upazila",
     "name_bn": "দিনাজপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 64
+    "bbs_code": 64,
+    "latitude": 25.6333,
+    "longitude": 88.65,
+    "formed_year": 1982
   },
   {
     "id": 82,
     "district_id": 9,
     "name_en": "Bhaluka Upazila",
     "name_bn": "ভালুকা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 13
+    "bbs_code": 13,
+    "latitude": 24.375,
+    "longitude": 90.3783,
+    "formed_year": 1983
   },
   {
     "id": 83,
     "district_id": 9,
     "name_en": "Dhobaura Upazila",
     "name_bn": "ধোবাউড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 16
+    "bbs_code": 16,
+    "latitude": 25.0917,
+    "longitude": 90.533,
+    "formed_year": 1983
   },
   {
     "id": 84,
     "district_id": 9,
     "name_en": "Fulbaria Upazila",
     "name_bn": "ফুলবাড়ীয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 20
+    "bbs_code": 20,
+    "latitude": 24.6333,
+    "longitude": 90.2667,
+    "formed_year": 1983
   },
   {
     "id": 85,
     "district_id": 9,
     "name_en": "Gafargaon Upazila",
     "name_bn": "গফরগাঁও উপজেলা",
-    "formed_year": null,
-    "bbs_code": 22
+    "bbs_code": 22,
+    "latitude": 24.4167,
+    "longitude": 90.55,
+    "formed_year": 1983
   },
   {
     "id": 86,
     "district_id": 9,
     "name_en": "Gouripur Upazila",
     "name_bn": "গৌরীপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 23
+    "bbs_code": 23,
+    "latitude": 24.7583,
+    "longitude": 90.575,
+    "formed_year": 1982
   },
   {
     "id": 87,
     "district_id": 9,
     "name_en": "Haluaghat Upazila",
     "name_bn": "হালুয়াঘাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 24
+    "bbs_code": 24,
+    "latitude": 25.125,
+    "longitude": 90.35,
+    "formed_year": 1983
   },
   {
     "id": 88,
     "district_id": 9,
     "name_en": "Iswarganj Upazila",
     "name_bn": "ঈশ্বরগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 31
+    "bbs_code": 31,
+    "latitude": 24.65,
+    "longitude": 90.5,
+    "formed_year": 1983
   },
   {
     "id": 89,
     "district_id": 9,
     "name_en": "Mymensingh Sadar Upazila",
     "name_bn": "ময়মনসিংহ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 52
+    "bbs_code": 52,
+    "latitude": 24.75,
+    "longitude": 90.4167,
+    "formed_year": 1984
   },
   {
     "id": 90,
     "district_id": 9,
     "name_en": "Muktagacha Upazila",
     "name_bn": "মুক্তাগাছা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 65
+    "bbs_code": 65,
+    "latitude": 24.7583,
+    "longitude": 90.2667,
+    "formed_year": 1983
   },
   {
     "id": 91,
     "district_id": 9,
     "name_en": "Nandail Upazila",
     "name_bn": "নান্দাইল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 72
+    "bbs_code": 72,
+    "latitude": 24.5704,
+    "longitude": 90.6906,
+    "formed_year": 1983
   },
   {
     "id": 92,
     "district_id": 9,
     "name_en": "Phulpur Upazila",
     "name_bn": "ফুলপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 81
+    "bbs_code": 81,
+    "latitude": 24.973,
+    "longitude": 90.349,
+    "formed_year": 1983
   },
   {
     "id": 93,
     "district_id": 9,
     "name_en": "Tarakanda Upazila",
     "name_bn": "তারাকান্দা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 88
+    "bbs_code": 88,
+    "latitude": 24.862,
+    "longitude": 90.44,
+    "formed_year": 2012
   },
   {
     "id": 94,
     "district_id": 9,
     "name_en": "Trishal Upazila",
     "name_bn": "ত্রিশাল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 24.575,
+    "longitude": 90.3917,
+    "formed_year": 1983
   },
   {
     "id": 95,
     "district_id": 9,
     "name_en": "South Gafargaon upazila",
     "name_bn": "দক্ষিণ গফরগাঁও উপজেলা",
-    "formed_year": null,
-    "bbs_code": 15
+    "bbs_code": 15,
+    "latitude": 24.3713,
+    "longitude": 90.5859,
+    "formed_year": 2026
   },
   {
     "id": 96,
     "district_id": 10,
     "name_en": "Barura Upazila",
     "name_bn": "বরুড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 9
+    "bbs_code": 9,
+    "latitude": 23.375,
+    "longitude": 91.0583,
+    "formed_year": 1983
   },
   {
     "id": 97,
     "district_id": 10,
     "name_en": "Brahmanpara Upazila",
     "name_bn": "ব্রাহ্মণপাড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 15
+    "bbs_code": 15,
+    "latitude": 23.617,
+    "longitude": 91.1083,
+    "formed_year": 1983
   },
   {
     "id": 98,
     "district_id": 10,
     "name_en": "Burichang Upazila",
     "name_bn": "বুড়িচং উপজেলা",
-    "formed_year": null,
-    "bbs_code": 18
+    "bbs_code": 18,
+    "latitude": 23.55,
+    "longitude": 91.1264,
+    "formed_year": 1983
   },
   {
     "id": 99,
     "district_id": 10,
     "name_en": "Chandina Upazila",
     "name_bn": "চান্দিনা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 27
+    "bbs_code": 27,
+    "latitude": 23.4833,
+    "longitude": 91.0083,
+    "formed_year": 1983
   },
   {
     "id": 100,
     "district_id": 10,
     "name_en": "Chauddagram Upazila",
     "name_bn": "চৌদ্দগ্রাম উপজেলা",
-    "formed_year": null,
-    "bbs_code": 31
+    "bbs_code": 31,
+    "latitude": 23.2283,
+    "longitude": 91.3133,
+    "formed_year": 1983
   },
   {
     "id": 101,
     "district_id": 10,
     "name_en": "Adarsha Sadar Upazila , Cumilla",
     "name_bn": "আদর্শ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 33
+    "bbs_code": 33,
+    "latitude": 23.467,
+    "longitude": 91.183,
+    "formed_year": 2005
   },
   {
     "id": 102,
     "district_id": 10,
     "name_en": "Sadar South Upazila",
     "name_bn": "সদর দক্ষিণ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 33
+    "bbs_code": 33,
+    "latitude": 23.367,
+    "longitude": 91.2,
+    "formed_year": 2005
   },
   {
     "id": 103,
     "district_id": 10,
     "name_en": "Daudkandi Upazila",
     "name_bn": "দাউদকান্দি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 36
+    "bbs_code": 36,
+    "latitude": 23.5333,
+    "longitude": 90.7167,
+    "formed_year": 1983
   },
   {
     "id": 104,
     "district_id": 10,
     "name_en": "Debidwar Upazila",
     "name_bn": "দেবিদ্বার উপজেলা",
-    "formed_year": null,
-    "bbs_code": 40
+    "bbs_code": 40,
+    "latitude": 23.6,
+    "longitude": 90.9917,
+    "formed_year": 1983
   },
   {
     "id": 105,
     "district_id": 10,
     "name_en": "Homna Upazila",
     "name_bn": "হোমনা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 54
+    "bbs_code": 54,
+    "latitude": 23.6833,
+    "longitude": 90.7917,
+    "formed_year": 1984
   },
   {
     "id": 106,
     "district_id": 10,
     "name_en": "Laksam Upazila",
     "name_bn": "লাকসাম উপজেলা",
-    "formed_year": null,
-    "bbs_code": 72
+    "bbs_code": 72,
+    "latitude": 23.2467,
+    "longitude": 91.1283,
+    "formed_year": 1983
   },
   {
     "id": 107,
     "district_id": 10,
     "name_en": "Monohargonj Upazila",
     "name_bn": "মনোহরগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 74
+    "bbs_code": 74,
+    "latitude": 23.167,
+    "longitude": 91.067,
+    "formed_year": 2005
   },
   {
     "id": 108,
     "district_id": 10,
     "name_en": "Meghna Upazila",
     "name_bn": "মেঘনা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 75
+    "bbs_code": 75,
+    "latitude": 23.62,
+    "longitude": 90.68,
+    "formed_year": 1998
   },
   {
     "id": 109,
     "district_id": 10,
     "name_en": "Muradnagar Upazila",
     "name_bn": "মুরাদনগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 81
+    "bbs_code": 81,
+    "latitude": 23.6383,
+    "longitude": 90.933,
+    "formed_year": 1983
   },
   {
     "id": 110,
     "district_id": 10,
     "name_en": "Nangalkot Upazila",
     "name_bn": "নাঙ্গলকোট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 87
+    "bbs_code": 87,
+    "latitude": 23.167,
+    "longitude": 91.2,
+    "formed_year": 1983
   },
   {
     "id": 111,
     "district_id": 10,
     "name_en": "Titas Upazila",
     "name_bn": "তিতাস উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 23.6,
+    "longitude": 90.767,
+    "formed_year": 2004
   },
   {
     "id": 112,
     "district_id": 10,
     "name_en": "Lalmai Upazila",
     "name_bn": "লালমাই উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 23.359,
+    "longitude": 91.139,
+    "formed_year": 2017
   },
   {
     "id": 113,
     "district_id": 10,
     "name_en": "Bangara Upazila",
     "name_bn": "বাঙ্গরা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 6
+    "bbs_code": 6,
+    "latitude": 23.7228,
+    "longitude": 90.9512,
+    "formed_year": 2026
   },
   {
     "id": 114,
     "district_id": 11,
     "name_en": "Agailjhara Upazila",
     "name_bn": "আগৈলঝাড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 2
+    "bbs_code": 2,
+    "latitude": 22.967,
+    "longitude": 90.15,
+    "formed_year": 1983
   },
   {
     "id": 115,
     "district_id": 11,
     "name_en": "Babuganj Upazila",
     "name_bn": "বাবুগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 3
+    "bbs_code": 3,
+    "latitude": 22.8319,
+    "longitude": 90.3222,
+    "formed_year": 1983
   },
   {
     "id": 116,
     "district_id": 11,
     "name_en": "Bakerganj Upazila",
     "name_bn": "বাকেরগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 7
+    "bbs_code": 7,
+    "latitude": 22.55,
+    "longitude": 90.3383,
+    "formed_year": 1983
   },
   {
     "id": 117,
     "district_id": 11,
     "name_en": "Banaripara Upazila",
     "name_bn": "বানারীপাড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 10
+    "bbs_code": 10,
+    "latitude": 22.7819,
+    "longitude": 90.1667,
+    "formed_year": 1983
   },
   {
     "id": 118,
     "district_id": 11,
     "name_en": "Gournadi Upazila",
     "name_bn": "গৌরনদী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 32
+    "bbs_code": 32,
+    "latitude": 22.9736,
+    "longitude": 90.2306,
+    "formed_year": 1982
   },
   {
     "id": 119,
     "district_id": 11,
     "name_en": "Hizla Upazila",
     "name_bn": "হিজলা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 36
+    "bbs_code": 36,
+    "latitude": 22.9,
+    "longitude": 90.5083,
+    "formed_year": 1983
   },
   {
     "id": 120,
     "district_id": 11,
     "name_en": "Barishal Sadar Upazila",
     "name_bn": "বরিশাল সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 51
+    "bbs_code": 51,
+    "latitude": 22.7,
+    "longitude": 90.3667,
+    "formed_year": 1983
   },
   {
     "id": 121,
     "district_id": 11,
     "name_en": "Mehendiganj Upazila",
     "name_bn": "মেহেন্দিগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 62
+    "bbs_code": 62,
+    "latitude": 22.8319,
+    "longitude": 90.5333,
+    "formed_year": 1983
   },
   {
     "id": 122,
     "district_id": 11,
     "name_en": "Muladi Upazila",
     "name_bn": "মুলাদী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 69
+    "bbs_code": 69,
+    "latitude": 22.9153,
+    "longitude": 90.415,
+    "formed_year": 1983
   },
   {
     "id": 123,
     "district_id": 11,
     "name_en": "Wazirpur Upazila",
     "name_bn": "উজিরপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 22.8111,
+    "longitude": 90.2444,
+    "formed_year": 1983
   },
   {
     "id": 124,
     "district_id": 12,
     "name_en": "Begumganj Upazila",
     "name_bn": "বেগমগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 7
+    "bbs_code": 7,
+    "latitude": 22.95,
+    "longitude": 91.1,
+    "formed_year": 1983
   },
   {
     "id": 125,
     "district_id": 12,
     "name_en": "Chatkhil Upazila",
     "name_bn": "চাটখিল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 10
+    "bbs_code": 10,
+    "latitude": 23.05,
+    "longitude": 90.9583,
+    "formed_year": 1983
   },
   {
     "id": 126,
     "district_id": 12,
     "name_en": "Companiganj Upazila",
     "name_bn": "কোম্পানীগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 21
+    "bbs_code": 21,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 127,
     "district_id": 12,
     "name_en": "Hatia Upazila",
     "name_bn": "হাতিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 36
+    "bbs_code": 36,
+    "latitude": 22.3667,
+    "longitude": 91.125,
+    "formed_year": 1983
   },
   {
     "id": 128,
     "district_id": 12,
     "name_en": "Senbug Upazila",
     "name_bn": "সেনবাগ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 80
+    "bbs_code": 80,
+    "latitude": 22.9833,
+    "longitude": 91.2333,
+    "formed_year": 1983
   },
   {
     "id": 129,
     "district_id": 12,
     "name_en": "Sonaimuri Upazila",
     "name_bn": "সোনাইমুড়ী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 83
+    "bbs_code": 83,
+    "latitude": 23.0383,
+    "longitude": 91.1083,
+    "formed_year": 2005
   },
   {
     "id": 130,
     "district_id": 12,
     "name_en": "Subarnachar Upazila",
     "name_bn": "সুবর্ণচর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 85
+    "bbs_code": 85,
+    "latitude": 22.683,
+    "longitude": 91.11,
+    "formed_year": 2005
   },
   {
     "id": 131,
     "district_id": 12,
     "name_en": "Noakhali Sadar Upazila",
     "name_bn": "নোয়াখালী সদর",
-    "formed_year": null,
-    "bbs_code": 87
+    "bbs_code": 87,
+    "latitude": 22.833,
+    "longitude": 91.1,
+    "formed_year": 1984
   },
   {
     "id": 132,
     "district_id": 12,
     "name_en": "Kabirhat Upazila",
     "name_bn": "কবিরহাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 22.833,
+    "longitude": 91.2,
+    "formed_year": 2006
   },
   {
     "id": 133,
     "district_id": 13,
     "name_en": "Adamdighi Upazila",
     "name_bn": "আদমদিঘি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 6
+    "bbs_code": 6,
+    "latitude": 24.817,
+    "longitude": 89.033,
+    "formed_year": 1983
   },
   {
     "id": 134,
     "district_id": 13,
     "name_en": "Bogura Sadar Upazila",
     "name_bn": "বগুড়া সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 20
+    "bbs_code": 20,
+    "latitude": 24.85,
+    "longitude": 89.367,
+    "formed_year": 1983
   },
   {
     "id": 135,
     "district_id": 13,
     "name_en": "Dhunot Upazila",
     "name_bn": "ধুনট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 27
+    "bbs_code": 27,
+    "latitude": 24.683,
+    "longitude": 89.533,
+    "formed_year": 1983
   },
   {
     "id": 136,
     "district_id": 13,
     "name_en": "Dupchanchia Upazila",
     "name_bn": "দুপচাচিঁয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 33
+    "bbs_code": 33,
+    "latitude": 24.867,
+    "longitude": 89.167,
+    "formed_year": 1983
   },
   {
     "id": 137,
     "district_id": 13,
     "name_en": "Gabtali Upazila",
     "name_bn": "গাবতলী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 40
+    "bbs_code": 40,
+    "latitude": 24.883,
+    "longitude": 89.45,
+    "formed_year": 1983
   },
   {
     "id": 138,
     "district_id": 13,
     "name_en": "Kahaloo Upazila",
     "name_bn": "কাহালু উপজেলা",
-    "formed_year": null,
-    "bbs_code": 54
+    "bbs_code": 54,
+    "latitude": 24.817,
+    "longitude": 89.267,
+    "formed_year": 1983
   },
   {
     "id": 139,
     "district_id": 13,
     "name_en": "Nondigram Upazila",
     "name_bn": "নন্দিগ্রাম উপজেলা",
-    "formed_year": null,
-    "bbs_code": 67
+    "bbs_code": 67,
+    "latitude": 24.667,
+    "longitude": 89.233,
+    "formed_year": 1983
   },
   {
     "id": 140,
     "district_id": 13,
     "name_en": "Shariakandi Upazila",
     "name_bn": "সারিয়াকান্দি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 81
+    "bbs_code": 81,
+    "latitude": 24.883,
+    "longitude": 89.567,
+    "formed_year": 1983
   },
   {
     "id": 141,
     "district_id": 13,
     "name_en": "Shajahanpur Upazila",
     "name_bn": "শাজাহানপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 85
+    "bbs_code": 85,
+    "latitude": 24.767,
+    "longitude": 89.4,
+    "formed_year": 2003
   },
   {
     "id": 142,
     "district_id": 13,
     "name_en": "Sherpur Upazila",
     "name_bn": "শেরপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 88
+    "bbs_code": 88,
+    "latitude": 24.667,
+    "longitude": 89.417,
+    "formed_year": 1983
   },
   {
     "id": 143,
     "district_id": 13,
     "name_en": "Shibganj Upazila, Bogura",
     "name_bn": "শিবগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 25.017,
+    "longitude": 89.317,
+    "formed_year": 1983
   },
   {
     "id": 144,
     "district_id": 13,
     "name_en": "Sonatala Upazila",
     "name_bn": "সোনাতলা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 95
+    "bbs_code": 95,
+    "latitude": 25.0333,
+    "longitude": 89.5,
+    "formed_year": 1984
   },
   {
     "id": 145,
     "district_id": 13,
     "name_en": "Mokamtala Upazila",
     "name_bn": "মোকামতলা উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 25.01,
+    "longitude": 89.37,
+    "formed_year": 2026
   },
   {
     "id": 146,
     "district_id": 14,
     "name_en": "Atghoria Upazila",
     "name_bn": "আটঘরিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 5
+    "bbs_code": 5,
+    "latitude": 24.1333,
+    "longitude": 89.25,
+    "formed_year": 1983
   },
   {
     "id": 147,
     "district_id": 14,
     "name_en": "Bera Upazila",
     "name_bn": "বেড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 16
+    "bbs_code": 16,
+    "latitude": 24.0667,
+    "longitude": 89.625,
+    "formed_year": 1983
   },
   {
     "id": 148,
     "district_id": 14,
     "name_en": "Bhangura Upazila",
     "name_bn": "ভাঙ্গুড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 19
+    "bbs_code": 19,
+    "latitude": 24.225,
+    "longitude": 89.4,
+    "formed_year": 1981
   },
   {
     "id": 149,
     "district_id": 14,
     "name_en": "Chatmohar Upazila",
     "name_bn": "চাটমোহর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 22
+    "bbs_code": 22,
+    "latitude": 24.225,
+    "longitude": 89.2917,
+    "formed_year": 1982
   },
   {
     "id": 150,
     "district_id": 14,
     "name_en": "Faridpur Upazila",
     "name_bn": "ফরিদপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 33
+    "bbs_code": 33,
+    "latitude": 24.1583,
+    "longitude": 89.4528,
+    "formed_year": 1983
   },
   {
     "id": 151,
     "district_id": 14,
     "name_en": "Ishurdi Upazila",
     "name_bn": "ঈশ্বরদী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 39
+    "bbs_code": 39,
+    "latitude": 24.15,
+    "longitude": 89.0667,
+    "formed_year": 1983
   },
   {
     "id": 152,
     "district_id": 14,
     "name_en": "Pabna Sadar Upazila",
     "name_bn": "পাবনা সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 55
+    "bbs_code": 55,
+    "latitude": 24.0042,
+    "longitude": 89.25,
+    "formed_year": 1984
   },
   {
     "id": 153,
     "district_id": 14,
     "name_en": "Santhia Upazila",
     "name_bn": "সাঁথিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 72
+    "bbs_code": 72,
+    "latitude": 24.0583,
+    "longitude": 89.5333,
+    "formed_year": 1986
   },
   {
     "id": 154,
     "district_id": 14,
     "name_en": "Sujanagar Upazila",
     "name_bn": "সুজানগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 83
+    "bbs_code": 83,
+    "latitude": 23.917,
+    "longitude": 89.433,
+    "formed_year": 1983
   },
   {
     "id": 155,
     "district_id": 15,
     "name_en": "Botiaghata Upazila",
     "name_bn": "বটিয়াঘাটা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 12
+    "bbs_code": 12,
+    "latitude": 22.7417,
+    "longitude": 89.5167,
+    "formed_year": 1984
   },
   {
     "id": 156,
     "district_id": 15,
     "name_en": "Dakop Upazila",
     "name_bn": "দাকোপ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 17
+    "bbs_code": 17,
+    "latitude": 22.5717,
+    "longitude": 89.5117,
+    "formed_year": 1983
   },
   {
     "id": 157,
     "district_id": 15,
     "name_en": "Dumuria Upazila",
     "name_bn": "ডুমুরিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 30
+    "bbs_code": 30,
+    "latitude": 22.8083,
+    "longitude": 89.425,
+    "formed_year": 1983
   },
   {
     "id": 158,
     "district_id": 15,
     "name_en": "Koyra Upazila",
     "name_bn": "কয়রা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 53
+    "bbs_code": 53,
+    "latitude": 22.3417,
+    "longitude": 89.3,
+    "formed_year": 1983
   },
   {
     "id": 159,
     "district_id": 15,
     "name_en": "Paikgasa Upazila",
     "name_bn": "পাইকগাছা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 64
+    "bbs_code": 64,
+    "latitude": 22.5919,
+    "longitude": 89.3369,
+    "formed_year": 1983
   },
   {
     "id": 160,
     "district_id": 15,
     "name_en": "Fultola Upazila",
     "name_bn": "ফুলতলা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 69
+    "bbs_code": 69,
+    "latitude": 22.975,
+    "longitude": 89.4583,
+    "formed_year": 1983
   },
   {
     "id": 161,
     "district_id": 15,
     "name_en": "Rupsha Upazila",
     "name_bn": "রূপসা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 75
+    "bbs_code": 75,
+    "latitude": 22.8333,
+    "longitude": 89.5833,
+    "formed_year": 1983
   },
   {
     "id": 162,
     "district_id": 15,
     "name_en": "Terokhada Upazila",
     "name_bn": "তেরখাদা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 22.9417,
+    "longitude": 89.6694,
+    "formed_year": 1983
   },
   {
     "id": 163,
     "district_id": 15,
     "name_en": "Digholia Upazila",
     "name_bn": "দিঘলিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 40
+    "bbs_code": 40,
+    "latitude": 22.9083,
+    "longitude": 89.5333,
+    "formed_year": 1987
   },
   {
     "id": 164,
     "district_id": 16,
     "name_en": "Bheramara Upazila",
     "name_bn": "ভেড়ামারা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 15
+    "bbs_code": 15,
+    "latitude": 24.0167,
+    "longitude": 88.9917,
+    "formed_year": 1983
   },
   {
     "id": 165,
     "district_id": 16,
     "name_en": "Daulatpur Upazila",
     "name_bn": "দৌলতপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 39
+    "bbs_code": 39,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 166,
     "district_id": 16,
     "name_en": "Khoksa Upazila",
     "name_bn": "খোকসা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 63
+    "bbs_code": 63,
+    "latitude": 23.8,
+    "longitude": 89.2833,
+    "formed_year": 1981
   },
   {
     "id": 167,
     "district_id": 16,
     "name_en": "Kumarkhali Upazila",
     "name_bn": "কুমারখালী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 71
+    "bbs_code": 71,
+    "latitude": 23.8542,
+    "longitude": 89.2417,
+    "formed_year": 1983
   },
   {
     "id": 168,
     "district_id": 16,
     "name_en": "Kushtia Sadar Upazila",
     "name_bn": "কুষ্টিয়া সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 79
+    "bbs_code": 79,
+    "latitude": 23.9,
+    "longitude": 89.133,
+    "formed_year": 1983
   },
   {
     "id": 169,
     "district_id": 16,
     "name_en": "Mirpur Upazila",
     "name_bn": "মিরপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 23.9333,
+    "longitude": 89,
+    "formed_year": 1983
   },
   {
     "id": 170,
     "district_id": 17,
     "name_en": "Basail Upazila",
     "name_bn": "বাসাইল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 9
+    "bbs_code": 9,
+    "latitude": 24.2167,
+    "longitude": 90.05,
+    "formed_year": 1983
   },
   {
     "id": 171,
     "district_id": 17,
     "name_en": "Bhuapur Upazila",
     "name_bn": "ভূঞাপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 19
+    "bbs_code": 19,
+    "latitude": 24.4583,
+    "longitude": 89.8667,
+    "formed_year": 1983
   },
   {
     "id": 172,
     "district_id": 17,
     "name_en": "Delduar Upazila",
     "name_bn": "দেলদুয়ার উপজেলা",
-    "formed_year": null,
-    "bbs_code": 23
+    "bbs_code": 23,
+    "latitude": 24.1417,
+    "longitude": 89.9667,
+    "formed_year": 1983
   },
   {
     "id": 173,
     "district_id": 17,
     "name_en": "Dhanbari Upazila",
     "name_bn": "ধনবাড়ী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 25
+    "bbs_code": 25,
+    "latitude": 24.617,
+    "longitude": 90.025,
+    "formed_year": 2006
   },
   {
     "id": 174,
     "district_id": 17,
     "name_en": "Ghatail Upazila",
     "name_bn": "ঘাটাইল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 28
+    "bbs_code": 28,
+    "latitude": 24.467,
+    "longitude": 89.967,
+    "formed_year": 1983
   },
   {
     "id": 175,
     "district_id": 17,
     "name_en": "Gopalpur Upazila",
     "name_bn": "গোপালপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 38
+    "bbs_code": 38,
+    "latitude": 24.5583,
+    "longitude": 89.9167,
+    "formed_year": 1983
   },
   {
     "id": 176,
     "district_id": 17,
     "name_en": "Kalihati Upazila",
     "name_bn": "কালিহাতী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 24.3833,
+    "longitude": 90.0083,
+    "formed_year": 1983
   },
   {
     "id": 177,
     "district_id": 17,
     "name_en": "Madhupur Upazila",
     "name_bn": "মধুপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 57
+    "bbs_code": 57,
+    "latitude": 24.6167,
+    "longitude": 90.025,
+    "formed_year": 1983
   },
   {
     "id": 178,
     "district_id": 17,
     "name_en": "Mirzapur Upazila",
     "name_bn": "মির্জাপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 66
+    "bbs_code": 66,
+    "latitude": 24.1083,
+    "longitude": 90.0917,
+    "formed_year": 1982
   },
   {
     "id": 179,
     "district_id": 17,
     "name_en": "Nagarpur Upazila",
     "name_bn": "নাগরপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 76
+    "bbs_code": 76,
+    "latitude": 24.05,
+    "longitude": 89.875,
+    "formed_year": 1983
   },
   {
     "id": 180,
     "district_id": 17,
     "name_en": "Sakhipur Upazila",
     "name_bn": "সখিপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 85
+    "bbs_code": 85,
+    "latitude": 24.3192,
+    "longitude": 90.1725,
+    "formed_year": 1983
   },
   {
     "id": 181,
     "district_id": 17,
     "name_en": "Tangail Sadar Upazila",
     "name_bn": "টাঙ্গাইল সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 95
+    "bbs_code": 95,
+    "latitude": 24.2573,
+    "longitude": 89.9278,
+    "formed_year": 1984
   },
   {
     "id": 182,
     "district_id": 18,
     "name_en": "Bauphal Upazila",
     "name_bn": "বাউফল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 38
+    "bbs_code": 38,
+    "latitude": 22.43,
+    "longitude": 90.5133,
+    "formed_year": 1983
   },
   {
     "id": 183,
     "district_id": 18,
     "name_en": "Dashmina Upazila",
     "name_bn": "দশমিনা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 52
+    "bbs_code": 52,
+    "latitude": 22.2833,
+    "longitude": 90.5903,
+    "formed_year": 1983
   },
   {
     "id": 184,
     "district_id": 18,
     "name_en": "Dumki Upazila",
     "name_bn": "দুমকী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 55
+    "bbs_code": 55,
+    "latitude": 22.433,
+    "longitude": 90.367,
+    "formed_year": 2000
   },
   {
     "id": 185,
     "district_id": 18,
     "name_en": "Kalapara Upazila",
     "name_bn": "কলাপাড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 66
+    "bbs_code": 66,
+    "latitude": 21.9861,
+    "longitude": 90.2422,
+    "formed_year": 1983
   },
   {
     "id": 186,
     "district_id": 18,
     "name_en": "Mirzaganj Upazila",
     "name_bn": "মির্জাগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 76
+    "bbs_code": 76,
+    "latitude": 22.3625,
+    "longitude": 90.2417,
+    "formed_year": 1983
   },
   {
     "id": 187,
     "district_id": 18,
     "name_en": "Patuakhali Sadar Upazila",
     "name_bn": "পটুয়াখালী সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 95
+    "bbs_code": 95,
+    "latitude": 22.3542,
+    "longitude": 90.3181,
+    "formed_year": 1983
   },
   {
     "id": 188,
     "district_id": 18,
     "name_en": "Rangabali Upazila",
     "name_bn": "রাঙ্গাবালী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 97
+    "bbs_code": 97,
+    "latitude": 21.933,
+    "longitude": 90.433,
+    "formed_year": 2011
   },
   {
     "id": 189,
     "district_id": 18,
     "name_en": "Galachipa Upazila",
     "name_bn": "গলাচিপা উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 22.1639,
+    "longitude": 90.4306,
+    "formed_year": 1983
   },
   {
     "id": 190,
     "district_id": 19,
     "name_en": "Bokshiganj Upazila",
     "name_bn": "বকশীগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 7
+    "bbs_code": 7,
+    "latitude": 25.225,
+    "longitude": 89.875,
+    "formed_year": 1983
   },
   {
     "id": 191,
     "district_id": 19,
     "name_en": "Dewangonj Upazila",
     "name_bn": "দেওয়ানগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 15
+    "bbs_code": 15,
+    "latitude": 25.1417,
+    "longitude": 89.7833,
+    "formed_year": 1983
   },
   {
     "id": 192,
     "district_id": 19,
     "name_en": "Islampur Upazila",
     "name_bn": "ইসলামপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 29
+    "bbs_code": 29,
+    "latitude": 25.0833,
+    "longitude": 89.7917,
+    "formed_year": 1983
   },
   {
     "id": 193,
     "district_id": 19,
     "name_en": "Jamalpur Sadar Upazila",
     "name_bn": "জামালপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 36
+    "bbs_code": 36,
+    "latitude": 24.9167,
+    "longitude": 89.9583,
+    "formed_year": 1983
   },
   {
     "id": 194,
     "district_id": 19,
     "name_en": "Madarganj Upazila",
     "name_bn": "মাদারগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 58
+    "bbs_code": 58,
+    "latitude": 24.8917,
+    "longitude": 89.75,
+    "formed_year": 1983
   },
   {
     "id": 195,
     "district_id": 19,
     "name_en": "Melandah Upazila",
     "name_bn": "মেলান্দহ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 61
+    "bbs_code": 61,
+    "latitude": 24.967,
+    "longitude": 89.833,
+    "formed_year": 1983
   },
   {
     "id": 196,
     "district_id": 19,
     "name_en": "Sarishabari Upazila",
     "name_bn": "সরিষাবাড়ী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 85
+    "bbs_code": 85,
+    "latitude": 24.7417,
+    "longitude": 89.833,
+    "formed_year": 1983
   },
   {
     "id": 197,
     "district_id": 20,
     "name_en": "Alikadam Upazila",
     "name_bn": "আলীকদম উপজেলা",
-    "formed_year": null,
-    "bbs_code": 4
+    "bbs_code": 4,
+    "latitude": 21.6667,
+    "longitude": 92.3056,
+    "formed_year": 1983
   },
   {
     "id": 198,
     "district_id": 20,
     "name_en": "Bandarban Sadar Upazila",
     "name_bn": "বান্দরবান সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 14
+    "bbs_code": 14,
+    "latitude": 22.2333,
+    "longitude": 92.1917,
+    "formed_year": 1984
   },
   {
     "id": 199,
     "district_id": 20,
     "name_en": "Lama Upazila",
     "name_bn": "লামা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 51
+    "bbs_code": 51,
+    "latitude": 21.775,
+    "longitude": 92.2,
+    "formed_year": 1985
   },
   {
     "id": 200,
     "district_id": 20,
     "name_en": "Naikhongchhari Upazila",
     "name_bn": "নাইক্ষ্যংছড়ি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 73
+    "bbs_code": 73,
+    "latitude": 21.4167,
+    "longitude": 92.1833,
+    "formed_year": 1985
   },
   {
     "id": 201,
     "district_id": 20,
     "name_en": "Rowangchhari Upazila",
     "name_bn": "রোয়াংছড়ি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 89
+    "bbs_code": 89,
+    "latitude": 22.167,
+    "longitude": 92.333,
+    "formed_year": 1985
   },
   {
     "id": 202,
     "district_id": 20,
     "name_en": "Ruma Upazila",
     "name_bn": "রুমা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 91
+    "bbs_code": 91,
+    "latitude": 22.05,
+    "longitude": 92.4167,
+    "formed_year": 1985
   },
   {
     "id": 203,
     "district_id": 20,
     "name_en": "Thanchi Upazila",
     "name_bn": "থানচি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 95
+    "bbs_code": 95,
+    "latitude": 21.7861,
+    "longitude": 92.4278,
+    "formed_year": 1985
   },
   {
     "id": 204,
     "district_id": 21,
     "name_en": "Dighinala Upazila",
     "name_bn": "দীঘিনালা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 43
+    "bbs_code": 43,
+    "latitude": 23.2583,
+    "longitude": 92.0583,
+    "formed_year": 1984
   },
   {
     "id": 205,
     "district_id": 21,
     "name_en": "Manikchari Upazila",
     "name_bn": "মানিকছড়ি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 67
+    "bbs_code": 67,
+    "latitude": 22.8347,
+    "longitude": 91.8361,
+    "formed_year": 1983
   },
   {
     "id": 206,
     "district_id": 21,
     "name_en": "Khagrachhari Sadar Upazila",
     "name_bn": "খাগড়াছড়ি সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 49
+    "bbs_code": 49,
+    "latitude": 23.0417,
+    "longitude": 91.9944,
+    "formed_year": 1984
   },
   {
     "id": 207,
     "district_id": 21,
     "name_en": "Laxmichhari Upazila",
     "name_bn": "লক্ষীছড়ি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 61
+    "bbs_code": 61,
+    "latitude": 22.7903,
+    "longitude": 91.9,
+    "formed_year": 1983
   },
   {
     "id": 208,
     "district_id": 21,
     "name_en": "Mohalchari Upazila",
     "name_bn": "মহালছড়ি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 65
+    "bbs_code": 65,
+    "latitude": 22.9194,
+    "longitude": 92.025,
+    "formed_year": 1982
   },
   {
     "id": 209,
     "district_id": 21,
     "name_en": "Matiranga Upazila",
     "name_bn": "মাটিরাঙ্গা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 70
+    "bbs_code": 70,
+    "latitude": 23.0417,
+    "longitude": 91.875,
+    "formed_year": 1983
   },
   {
     "id": 210,
     "district_id": 21,
     "name_en": "Panchari Upazila",
     "name_bn": "পানছড়ি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 77
+    "bbs_code": 77,
+    "latitude": 23.2903,
+    "longitude": 91.9,
+    "formed_year": 1984
   },
   {
     "id": 211,
     "district_id": 21,
     "name_en": "Ramgarh Upazila",
     "name_bn": "রামগড় উপজেলা",
-    "formed_year": null,
-    "bbs_code": 80
+    "bbs_code": 80,
+    "latitude": 22.9667,
+    "longitude": 91.7,
+    "formed_year": 1983
   },
   {
     "id": 212,
     "district_id": 21,
     "name_en": "Guimara Upazila",
     "name_bn": "গুইমারা উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 22.9597,
+    "longitude": 91.8681,
+    "formed_year": 2020
   },
   {
     "id": 213,
     "district_id": 22,
     "name_en": "Baghaichari Upazila",
     "name_bn": "বাঘাইছড়ি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 7
+    "bbs_code": 7,
+    "latitude": 23.15,
+    "longitude": 92.1917,
+    "formed_year": 1983
   },
   {
     "id": 214,
     "district_id": 22,
     "name_en": "Barkal Upazila",
     "name_bn": "বরকল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 21
+    "bbs_code": 21,
+    "latitude": 22.7333,
+    "longitude": 92.3583,
+    "formed_year": 1983
   },
   {
     "id": 215,
     "district_id": 22,
     "name_en": "Kawkhali Upazila. Rangamati",
     "name_bn": "কাউখালী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 25
+    "bbs_code": 25,
+    "latitude": 22.533,
+    "longitude": 92.017,
+    "formed_year": 1982
   },
   {
     "id": 216,
     "district_id": 22,
     "name_en": "Kaptai Upazila",
     "name_bn": "কাপ্তাই উপজেলা",
-    "formed_year": null,
-    "bbs_code": 36
+    "bbs_code": 36,
+    "latitude": 22.5,
+    "longitude": 92.2167,
+    "formed_year": 1983
   },
   {
     "id": 217,
     "district_id": 22,
     "name_en": "Juraichari Upazila",
     "name_bn": "জুরাছড়ি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 22.6667,
+    "longitude": 92.3833,
+    "formed_year": 1983
   },
   {
     "id": 218,
     "district_id": 22,
     "name_en": "Langadu Upazila",
     "name_bn": "লংগদু উপজেলা",
-    "formed_year": null,
-    "bbs_code": 58
+    "bbs_code": 58,
+    "latitude": 22.95,
+    "longitude": 92.15,
+    "formed_year": 1982
   },
   {
     "id": 219,
     "district_id": 22,
     "name_en": "Naniarchar Upazila",
     "name_bn": "নানিয়ারচর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 75
+    "bbs_code": 75,
+    "latitude": 22.8583,
+    "longitude": 92.1167,
+    "formed_year": 1983
   },
   {
     "id": 220,
     "district_id": 22,
     "name_en": "Rangamati Sadar Upazila",
     "name_bn": "রাঙ্গামাটি সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 87
+    "bbs_code": 87,
+    "latitude": 22.65,
+    "longitude": 92.1833,
+    "formed_year": 1983
   },
   {
     "id": 221,
     "district_id": 22,
     "name_en": "Rajasthali Upazila",
     "name_bn": "রাজস্থলী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 78
+    "bbs_code": 78,
+    "latitude": 22.3833,
+    "longitude": 92.2417,
+    "formed_year": 1983
   },
   {
     "id": 222,
     "district_id": 22,
     "name_en": "Belaichari Upazila",
     "name_bn": "বিলাইছড়ি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 29
+    "bbs_code": 29,
+    "latitude": 22.4667,
+    "longitude": 92.375,
+    "formed_year": 1983
   },
   {
     "id": 223,
     "district_id": 23,
     "name_en": "Gazipur Sadar Upazila",
     "name_bn": "গাজীপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 30
+    "bbs_code": 30,
+    "latitude": 24,
+    "longitude": 90.425,
+    "formed_year": 1983
   },
   {
     "id": 224,
     "district_id": 23,
     "name_en": "Kaliakair Upazila",
     "name_bn": "কালিয়াকৈর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 32
+    "bbs_code": 32,
+    "latitude": 24.075,
+    "longitude": 90.2167,
+    "formed_year": 1983
   },
   {
     "id": 225,
     "district_id": 23,
     "name_en": "Kaliganj Upazila",
     "name_bn": "কালীগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 34
+    "bbs_code": 34,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 226,
     "district_id": 23,
     "name_en": "Kapasia Upazila",
     "name_bn": "কাপাসিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 36
+    "bbs_code": 36,
+    "latitude": 24.1,
+    "longitude": 90.5708,
+    "formed_year": 1982
   },
   {
     "id": 227,
     "district_id": 23,
     "name_en": "Sreepur Upazila",
     "name_bn": "শ্রীপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 86
+    "bbs_code": 86,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 228,
     "district_id": 24,
     "name_en": "Gopalganj Sadar Upazila",
     "name_bn": "গোপালগঞ্জ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 32
+    "bbs_code": 32,
+    "latitude": 23.0167,
+    "longitude": 89.8333,
+    "formed_year": 1984
   },
   {
     "id": 229,
     "district_id": 24,
     "name_en": "Kashiani Upazila",
     "name_bn": "কাশিয়ানী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 43
+    "bbs_code": 43,
+    "latitude": 23.2167,
+    "longitude": 89.7,
+    "formed_year": 1983
   },
   {
     "id": 230,
     "district_id": 24,
     "name_en": "Kotalipara Upazila",
     "name_bn": "কোটালীপাড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 51
+    "bbs_code": 51,
+    "latitude": 22.9833,
+    "longitude": 89.9917,
+    "formed_year": 1983
   },
   {
     "id": 231,
     "district_id": 24,
     "name_en": "Muksudpur Upazila",
     "name_bn": "মুকসুদপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 58
+    "bbs_code": 58,
+    "latitude": 23.3167,
+    "longitude": 89.8667,
+    "formed_year": 1982
   },
   {
     "id": 232,
     "district_id": 24,
     "name_en": "Tungipara Upazila",
     "name_bn": "টুঙ্গিপাড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 91
+    "bbs_code": 91,
+    "latitude": 22.9,
+    "longitude": 89.883,
+    "formed_year": 1995
   },
   {
     "id": 233,
     "district_id": 25,
     "name_en": "Austagram Upazila",
     "name_bn": "অষ্টগ্রাম উপজেলা",
-    "formed_year": null,
-    "bbs_code": 2
+    "bbs_code": 2,
+    "latitude": 24.2667,
+    "longitude": 91.125,
+    "formed_year": 1983
   },
   {
     "id": 234,
     "district_id": 25,
     "name_en": "Bajitpur Upazila",
     "name_bn": "বাজিতপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 6
+    "bbs_code": 6,
+    "latitude": 24.217,
+    "longitude": 90.9583,
+    "formed_year": 1983
   },
   {
     "id": 235,
     "district_id": 25,
     "name_en": "Bhairab Upazila",
     "name_bn": "ভৈরব উপজেলা",
-    "formed_year": null,
-    "bbs_code": 11
+    "bbs_code": 11,
+    "latitude": 24.05,
+    "longitude": 90.9883,
+    "formed_year": 1983
   },
   {
     "id": 236,
     "district_id": 25,
     "name_en": "Hossainpur Upazila",
     "name_bn": "হোসেনপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 27
+    "bbs_code": 27,
+    "latitude": 24.417,
+    "longitude": 90.65,
+    "formed_year": 1983
   },
   {
     "id": 237,
     "district_id": 25,
     "name_en": "Itna Upazila",
     "name_bn": "ইটনা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 33
+    "bbs_code": 33,
+    "latitude": 24.533,
+    "longitude": 91.083,
+    "formed_year": 1983
   },
   {
     "id": 238,
     "district_id": 25,
     "name_en": "Karimgonj Upazila",
     "name_bn": "করিমগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 42
+    "bbs_code": 42,
+    "latitude": 24.4583,
+    "longitude": 90.8833,
+    "formed_year": 1983
   },
   {
     "id": 239,
     "district_id": 25,
     "name_en": "Katiadi Upazila",
     "name_bn": "কটিয়াদী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 45
+    "bbs_code": 45,
+    "latitude": 24.25,
+    "longitude": 90.7917,
+    "formed_year": 1983
   },
   {
     "id": 240,
     "district_id": 25,
     "name_en": "Kishoreganj Sadar Upazila",
     "name_bn": "কিশোরগঞ্জ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 49
+    "bbs_code": 49,
+    "latitude": 24.4333,
+    "longitude": 90.7833,
+    "formed_year": 1984
   },
   {
     "id": 241,
     "district_id": 25,
     "name_en": "Kuliarchar Upazila",
     "name_bn": "কুলিয়ারচর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 54
+    "bbs_code": 54,
+    "latitude": 24.1542,
+    "longitude": 90.9,
+    "formed_year": 1984
   },
   {
     "id": 242,
     "district_id": 25,
     "name_en": "Mithamoin Upazila",
     "name_bn": "মিঠামইন উপজেলা",
-    "formed_year": null,
-    "bbs_code": 59
+    "bbs_code": 59,
+    "latitude": 24.425,
+    "longitude": 91.0458,
+    "formed_year": 1983
   },
   {
     "id": 243,
     "district_id": 25,
     "name_en": "Nikli Upazila",
     "name_bn": "নিকলী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 76
+    "bbs_code": 76,
+    "latitude": 24.3167,
+    "longitude": 90.9333,
+    "formed_year": 1983
   },
   {
     "id": 244,
     "district_id": 25,
     "name_en": "Pakundia Upazila",
     "name_bn": "পাকুন্দিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 79
+    "bbs_code": 79,
+    "latitude": 24.3289,
+    "longitude": 90.6817,
+    "formed_year": 1983
   },
   {
     "id": 245,
     "district_id": 25,
     "name_en": "Tarail Upazila",
     "name_bn": "তাড়াইল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 92
+    "bbs_code": 92,
+    "latitude": 24.5383,
+    "longitude": 90.875,
+    "formed_year": 1983
   },
   {
     "id": 246,
     "district_id": 26,
     "name_en": "Kalkini Upazila",
     "name_bn": "কালকিনি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 40
+    "bbs_code": 40,
+    "latitude": 23.067,
+    "longitude": 90.2417,
+    "formed_year": 1984
   },
   {
     "id": 247,
     "district_id": 26,
     "name_en": "Madaripur Sadar Upazila",
     "name_bn": "মাদারীপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 54
+    "bbs_code": 54,
+    "latitude": 23.1667,
+    "longitude": 90.2083,
+    "formed_year": 1984
   },
   {
     "id": 248,
     "district_id": 26,
     "name_en": "Rajoir Upazila",
     "name_bn": "রাজৈর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 80
+    "bbs_code": 80,
+    "latitude": 23.2083,
+    "longitude": 90.0333,
+    "formed_year": 1984
   },
   {
     "id": 249,
     "district_id": 26,
     "name_en": "Shibchar Upazila",
     "name_bn": "শিবচর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 87
+    "bbs_code": 87,
+    "latitude": 23.35,
+    "longitude": 90.1667,
+    "formed_year": 1983
   },
   {
     "id": 250,
     "district_id": 26,
     "name_en": "Dasar Upazila",
     "name_bn": "ডাসার উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 23.09,
+    "longitude": 90.13,
+    "formed_year": 2021
   },
   {
     "id": 251,
     "district_id": 27,
     "name_en": "Daulatpur Upazila",
     "name_bn": "দৌলতপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 10
+    "bbs_code": 10,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 252,
     "district_id": 27,
     "name_en": "Gior Upazila",
     "name_bn": "ঘিওর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 22
+    "bbs_code": 22,
+    "latitude": 23.8875,
+    "longitude": 89.8375,
+    "formed_year": 1983
   },
   {
     "id": 253,
     "district_id": 27,
     "name_en": "Harirampur Upazila",
     "name_bn": "হরিরামপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 28
+    "bbs_code": 28,
+    "latitude": 23.7333,
+    "longitude": 89.9667,
+    "formed_year": 1983
   },
   {
     "id": 254,
     "district_id": 27,
     "name_en": "Manikganj Sadar Upazila",
     "name_bn": "মানিকগঞ্জ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 46
+    "bbs_code": 46,
+    "latitude": 23.85,
+    "longitude": 90.0111,
+    "formed_year": 1984
   },
   {
     "id": 255,
     "district_id": 27,
     "name_en": "Saturia Upazila",
     "name_bn": "সাটুরিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 70
+    "bbs_code": 70,
+    "latitude": 23.975,
+    "longitude": 90.0417,
+    "formed_year": 1984
   },
   {
     "id": 256,
     "district_id": 27,
     "name_en": "Shibaloy Upazila",
     "name_bn": "শিবালয় উপজেলা",
-    "formed_year": null,
-    "bbs_code": 78
+    "bbs_code": 78,
+    "latitude": 23.833,
+    "longitude": 89.7917,
+    "formed_year": 1983
   },
   {
     "id": 257,
     "district_id": 27,
     "name_en": "Singiar Upazila",
     "name_bn": "সিংগাইর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 82
+    "bbs_code": 82,
+    "latitude": 23.8153,
+    "longitude": 90.1342,
+    "formed_year": 1983
   },
   {
     "id": 258,
     "district_id": 28,
     "name_en": "Gajaria Upazila",
     "name_bn": "গজারিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 24
+    "bbs_code": 24,
+    "latitude": 23.5417,
+    "longitude": 90.6083,
+    "formed_year": 1983
   },
   {
     "id": 259,
     "district_id": 28,
     "name_en": "Louhajanj Upazila",
     "name_bn": "লৌহজং উপজেলা",
-    "formed_year": null,
-    "bbs_code": 44
+    "bbs_code": 44,
+    "latitude": 23.4667,
+    "longitude": 90.3417,
+    "formed_year": 1982
   },
   {
     "id": 260,
     "district_id": 28,
     "name_en": "Munshiganj Sadar Upazila",
     "name_bn": "মুন্সীগঞ্জ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 56
+    "bbs_code": 56,
+    "latitude": 23.4583,
+    "longitude": 90.5417,
+    "formed_year": 1984
   },
   {
     "id": 261,
     "district_id": 28,
     "name_en": "Sirajdikhan Upazila",
     "name_bn": "সিরাজদিখান উপজেলা",
-    "formed_year": null,
-    "bbs_code": 74
+    "bbs_code": 74,
+    "latitude": 23.5708,
+    "longitude": 90.3833,
+    "formed_year": 1983
   },
   {
     "id": 262,
     "district_id": 28,
     "name_en": "Sreenagar Upazila",
     "name_bn": "শ্রীনগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 84
+    "bbs_code": 84,
+    "latitude": 23.5361,
+    "longitude": 90.2917,
+    "formed_year": 1983
   },
   {
     "id": 263,
     "district_id": 28,
     "name_en": "Tongibari Upazila",
     "name_bn": "টংগিবাড়ী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 23.5,
+    "longitude": 90.4583,
+    "formed_year": 1983
   },
   {
     "id": 264,
     "district_id": 29,
     "name_en": "Araihazar Upazila",
     "name_bn": "আড়াইহাজার উপজেলা",
-    "formed_year": null,
-    "bbs_code": 2
+    "bbs_code": 2,
+    "latitude": 23.7917,
+    "longitude": 90.65,
+    "formed_year": 1983
   },
   {
     "id": 265,
     "district_id": 29,
     "name_en": "Sonargaon Upazila",
     "name_bn": "সোনারগাঁ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 4
+    "bbs_code": 4,
+    "latitude": 23.6583,
+    "longitude": 90.6083,
+    "formed_year": 1983
   },
   {
     "id": 266,
     "district_id": 29,
     "name_en": "Narayanganj Sadar Upazila",
     "name_bn": "নারায়নগঞ্জ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 58
+    "bbs_code": 58,
+    "latitude": 23.6,
+    "longitude": 90.5,
+    "formed_year": 1984
   },
   {
     "id": 267,
     "district_id": 29,
     "name_en": "Rupganj Upazila",
     "name_bn": "রূপগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 68
+    "bbs_code": 68,
+    "latitude": 23.7931,
+    "longitude": 90.5167,
+    "formed_year": 1983
   },
   {
     "id": 268,
     "district_id": 29,
     "name_en": "Bandar Upazila",
     "name_bn": "বন্দর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 68
+    "bbs_code": 68,
+    "latitude": 23.617,
+    "longitude": 90.525,
+    "formed_year": 1993
   },
   {
     "id": 269,
     "district_id": 30,
     "name_en": "Belabo Upazila",
     "name_bn": "বেলাবো উপজেলা",
-    "formed_year": null,
-    "bbs_code": 7
+    "bbs_code": 7,
+    "latitude": 24.0917,
+    "longitude": 90.85,
+    "formed_year": 1983
   },
   {
     "id": 270,
     "district_id": 30,
     "name_en": "Monohardi Upazila",
     "name_bn": "মনোহরদী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 52
+    "bbs_code": 52,
+    "latitude": 24.1278,
+    "longitude": 90.7,
+    "formed_year": 1982
   },
   {
     "id": 271,
     "district_id": 30,
     "name_en": "Narsingdi Sadar Upazila",
     "name_bn": "নরসিংদী সদর",
-    "formed_year": null,
-    "bbs_code": 60
+    "bbs_code": 60,
+    "latitude": 23.9167,
+    "longitude": 90.725,
+    "formed_year": 1984
   },
   {
     "id": 272,
     "district_id": 30,
     "name_en": "Palash Upazila",
     "name_bn": "পলাশ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 63
+    "bbs_code": 63,
+    "latitude": 23.95,
+    "longitude": 90.625,
+    "formed_year": 1982
   },
   {
     "id": 273,
     "district_id": 30,
     "name_en": "Raipura Upazila",
     "name_bn": "রায়পুরা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 64
+    "bbs_code": 64,
+    "latitude": 23.967,
+    "longitude": 90.875,
+    "formed_year": 1982
   },
   {
     "id": 274,
     "district_id": 30,
     "name_en": "Shibpur Upazila",
     "name_bn": "শিবপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 76
+    "bbs_code": 76,
+    "latitude": 24.375,
+    "longitude": 90.7383,
+    "formed_year": 1983
   },
   {
     "id": 275,
     "district_id": 31,
     "name_en": "Baliakandi Upazila",
     "name_bn": "বালিয়াকান্দি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 7
+    "bbs_code": 7,
+    "latitude": 23.635,
+    "longitude": 89.55,
+    "formed_year": 1983
   },
   {
     "id": 276,
     "district_id": 31,
     "name_en": "Goalanda Upazila",
     "name_bn": "গোয়ালন্দ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 29
+    "bbs_code": 29,
+    "latitude": 23.7333,
+    "longitude": 89.7611,
+    "formed_year": 1984
   },
   {
     "id": 277,
     "district_id": 31,
     "name_en": "Kalukhali Upazila",
     "name_bn": "কালুখালী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 23.7621,
+    "longitude": 89.4994,
+    "formed_year": 2009
   },
   {
     "id": 278,
     "district_id": 31,
     "name_en": "Pangsa Upazila",
     "name_bn": "পাংশা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 73
+    "bbs_code": 73,
+    "latitude": 23.7917,
+    "longitude": 89.4167,
+    "formed_year": 1984
   },
   {
     "id": 279,
     "district_id": 31,
     "name_en": "Rajbari Sadar Upazila",
     "name_bn": "রাজবাড়ী সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 76
+    "bbs_code": 76,
+    "latitude": 23.7542,
+    "longitude": 89.65,
+    "formed_year": 1983
   },
   {
     "id": 280,
     "district_id": 32,
     "name_en": "Bhedarganj Upazila",
     "name_bn": "ভেদরগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 14
+    "bbs_code": 14,
+    "latitude": 23.2036,
+    "longitude": 90.4397,
+    "formed_year": 1983
   },
   {
     "id": 281,
     "district_id": 32,
     "name_en": "Damudya Upazila",
     "name_bn": "ডামুড্যা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 25
+    "bbs_code": 25,
+    "latitude": 23.133,
+    "longitude": 90.433,
+    "formed_year": 1982
   },
   {
     "id": 282,
     "district_id": 32,
     "name_en": "Gosairhat Upazila",
     "name_bn": "গোসাইরহাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 36
+    "bbs_code": 36,
+    "latitude": 23.083,
+    "longitude": 90.433,
+    "formed_year": 1983
   },
   {
     "id": 283,
     "district_id": 32,
     "name_en": "Naria Upazila",
     "name_bn": "নড়িয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 65
+    "bbs_code": 65,
+    "latitude": 23.3,
+    "longitude": 90.4,
+    "formed_year": 1983
   },
   {
     "id": 284,
     "district_id": 32,
     "name_en": "Shariatpur Sadar Upazila",
     "name_bn": "শরিয়তপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 69
+    "bbs_code": 69,
+    "latitude": 23.217,
+    "longitude": 90.35,
+    "formed_year": 1984
   },
   {
     "id": 285,
     "district_id": 32,
     "name_en": "Zajira Upazila",
     "name_bn": "জাজিরা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 23.35,
+    "longitude": 90.3333,
+    "formed_year": 1984
   },
   {
     "id": 286,
     "district_id": 33,
     "name_en": "Chitalmari Upazila",
     "name_bn": "চিতলমারী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 14
+    "bbs_code": 14,
+    "latitude": 22.7917,
+    "longitude": 89.8783,
+    "formed_year": 1983
   },
   {
     "id": 287,
     "district_id": 33,
     "name_en": "Fakirhat Upazila",
     "name_bn": "ফকিরহাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 34
+    "bbs_code": 34,
+    "latitude": 22.7806,
+    "longitude": 89.7083,
+    "formed_year": 1983
   },
   {
     "id": 288,
     "district_id": 33,
     "name_en": "Kachua Upazila",
     "name_bn": "কচুয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 38
+    "bbs_code": 38,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 289,
     "district_id": 33,
     "name_en": "Mollahat Upazila",
     "name_bn": "মোল্লাহাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 56
+    "bbs_code": 56,
+    "latitude": 22.9417,
+    "longitude": 89.7,
+    "formed_year": 1983
   },
   {
     "id": 290,
     "district_id": 33,
     "name_en": "Mongla Upazila",
     "name_bn": "মোংলা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 58
+    "bbs_code": 58,
+    "latitude": 22.4833,
+    "longitude": 89.6083,
+    "formed_year": 1983
   },
   {
     "id": 291,
     "district_id": 33,
     "name_en": "Morrelganj Upazila",
     "name_bn": "মোরেলগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 60
+    "bbs_code": 60,
+    "latitude": 22.45,
+    "longitude": 89.8583,
+    "formed_year": 1985
   },
   {
     "id": 292,
     "district_id": 33,
     "name_en": "Rampal Upazila",
     "name_bn": "রামপাল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 73
+    "bbs_code": 73,
+    "latitude": 22.5667,
+    "longitude": 89.6639,
+    "formed_year": 1983
   },
   {
     "id": 293,
     "district_id": 33,
     "name_en": "Sarankhola Upazila",
     "name_bn": "শরণখোলা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 77
+    "bbs_code": 77,
+    "latitude": 22.2917,
+    "longitude": 89.7917,
+    "formed_year": 1983
   },
   {
     "id": 294,
     "district_id": 33,
     "name_en": "Bagerhat Sadar Upazila",
     "name_bn": "বাগেরহাট সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 8
+    "bbs_code": 8,
+    "latitude": 22.6633,
+    "longitude": 89.7917,
+    "formed_year": 1983
   },
   {
     "id": 295,
     "district_id": 34,
     "name_en": "Alamdanga Upazila",
     "name_bn": "আলমডাঙ্গা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 7
+    "bbs_code": 7,
+    "latitude": 23.7583,
+    "longitude": 88.95,
+    "formed_year": 1982
   },
   {
     "id": 296,
     "district_id": 34,
     "name_en": "Chuadanga Sadar Upazila",
     "name_bn": "চুয়াডাঙ্গা সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 23
+    "bbs_code": 23,
+    "latitude": 23.6417,
+    "longitude": 88.8583,
+    "formed_year": 1984
   },
   {
     "id": 297,
     "district_id": 34,
     "name_en": "Damurhuda Upazila",
     "name_bn": "দামুড়হুদা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 31
+    "bbs_code": 31,
+    "latitude": 23.617,
+    "longitude": 88.783,
+    "formed_year": 1983
   },
   {
     "id": 298,
     "district_id": 34,
     "name_en": "Jibannagar Upazila",
     "name_bn": "জীবননগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 55
+    "bbs_code": 55,
+    "latitude": 23.4167,
+    "longitude": 88.8208,
+    "formed_year": 1983
   },
   {
     "id": 299,
     "district_id": 35,
     "name_en": "Harinakundu Upazila",
     "name_bn": "হরিণাকুন্ডু উপজেলা",
-    "formed_year": null,
-    "bbs_code": 14
+    "bbs_code": 14,
+    "latitude": 23.6568,
+    "longitude": 89.0424,
+    "formed_year": 1983
   },
   {
     "id": 300,
     "district_id": 35,
     "name_en": "Jhenaidah Sadar Upazila",
     "name_bn": "ঝিনাইদহ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 19
+    "bbs_code": 19,
+    "latitude": 23.5417,
+    "longitude": 89.1833,
+    "formed_year": 1984
   },
   {
     "id": 301,
     "district_id": 35,
     "name_en": "Kaliganj Upazila",
     "name_bn": "কালীগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 33
+    "bbs_code": 33,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 302,
     "district_id": 35,
     "name_en": "Kotchandpur Upazila",
     "name_bn": "কোটচাঁদপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 42
+    "bbs_code": 42,
+    "latitude": 23.4,
+    "longitude": 89.0167,
+    "formed_year": 1983
   },
   {
     "id": 303,
     "district_id": 35,
     "name_en": "Moheshpur Upazila",
     "name_bn": "মহেশপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 71
+    "bbs_code": 71,
+    "latitude": 23.35,
+    "longitude": 88.9133,
+    "formed_year": 1983
   },
   {
     "id": 304,
     "district_id": 35,
     "name_en": "Shailkupa Upazila",
     "name_bn": "শৈলকুপা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 80
+    "bbs_code": 80,
+    "latitude": 23.6917,
+    "longitude": 89.25,
+    "formed_year": 1983
   },
   {
     "id": 305,
     "district_id": 36,
     "name_en": "Magura Sadar Upazila",
     "name_bn": "মাগুরা সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 57
+    "bbs_code": 57,
+    "latitude": 23.4875,
+    "longitude": 89.4208,
+    "formed_year": 1983
   },
   {
     "id": 306,
     "district_id": 36,
     "name_en": "Mohammadpur Upazila",
     "name_bn": "মহম্মদপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 66
+    "bbs_code": 66,
+    "latitude": 23.4042,
+    "longitude": 89.6042,
+    "formed_year": 1983
   },
   {
     "id": 307,
     "district_id": 36,
     "name_en": "Shalikha Upazila",
     "name_bn": "শালিখা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 85
+    "bbs_code": 85,
+    "latitude": 23.3056,
+    "longitude": 89.3792,
+    "formed_year": 1983
   },
   {
     "id": 308,
     "district_id": 36,
     "name_en": "Sreepur Upazila",
     "name_bn": "শ্রীপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 95
+    "bbs_code": 95,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 309,
     "district_id": 37,
     "name_en": "Gangni Upazila",
     "name_bn": "গাংনী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 23.817,
+    "longitude": 88.755,
+    "formed_year": 1984
   },
   {
     "id": 310,
     "district_id": 37,
     "name_en": "Mujibnagar Upazila",
     "name_bn": "মুজিবনগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 60
+    "bbs_code": 60,
+    "latitude": 23.65,
+    "longitude": 88.6,
+    "formed_year": 2000
   },
   {
     "id": 311,
     "district_id": 37,
     "name_en": "Meherpur Sadar Upazila",
     "name_bn": "মেহেরপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 87
+    "bbs_code": 87,
+    "latitude": 23.775,
+    "longitude": 88.6417,
+    "formed_year": 1984
   },
   {
     "id": 312,
     "district_id": 38,
     "name_en": "Kalia Upazila",
     "name_bn": "কালিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 28
+    "bbs_code": 28,
+    "latitude": 23.033,
+    "longitude": 89.633,
+    "formed_year": 1984
   },
   {
     "id": 313,
     "district_id": 38,
     "name_en": "Lohagara Upazila",
     "name_bn": "লোহাগড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 52
+    "bbs_code": 52,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 314,
     "district_id": 38,
     "name_en": "Narail Sadar Upazila",
     "name_bn": "নড়াইল সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 76
+    "bbs_code": 76,
+    "latitude": 23.1667,
+    "longitude": 89.5,
+    "formed_year": 1984
   },
   {
     "id": 315,
     "district_id": 39,
     "name_en": "Assasuni Upazila",
     "name_bn": "আশাশুনি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 4
+    "bbs_code": 4,
+    "latitude": 22.55,
+    "longitude": 89.1681,
+    "formed_year": 1983
   },
   {
     "id": 316,
     "district_id": 39,
     "name_en": "Debhata Upazila",
     "name_bn": "দেবহাটা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 25
+    "bbs_code": 25,
+    "latitude": 22.567,
+    "longitude": 88.967,
+    "formed_year": 1983
   },
   {
     "id": 317,
     "district_id": 39,
     "name_en": "Kalaroa Upazila",
     "name_bn": "কলারোয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 43
+    "bbs_code": 43,
+    "latitude": 22.875,
+    "longitude": 89.0417,
+    "formed_year": 1983
   },
   {
     "id": 318,
     "district_id": 39,
     "name_en": "Kaliganj Upazila",
     "name_bn": "কালিগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 319,
     "district_id": 39,
     "name_en": "Satkhira Sadar Upazila",
     "name_bn": "সাতক্ষীরা সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 82
+    "bbs_code": 82,
+    "latitude": 22.7167,
+    "longitude": 89.075,
+    "formed_year": 1984
   },
   {
     "id": 320,
     "district_id": 39,
     "name_en": "Shyamnagar Upazila",
     "name_bn": "শ্যামনগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 86
+    "bbs_code": 86,
+    "latitude": 22.33,
+    "longitude": 89.1033,
+    "formed_year": 1982
   },
   {
     "id": 321,
     "district_id": 39,
     "name_en": "Tala Upazila",
     "name_bn": "তালা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 90
+    "bbs_code": 90,
+    "latitude": 22.75,
+    "longitude": 89.25,
+    "formed_year": 1983
   },
   {
     "id": 322,
     "district_id": 40,
     "name_en": "Akhaura Upazila",
     "name_bn": "আখাউড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 2
+    "bbs_code": 2,
+    "latitude": 23.8681,
+    "longitude": 91.2083,
+    "formed_year": 1983
   },
   {
     "id": 323,
     "district_id": 40,
     "name_en": "Bancharampur Upazila",
     "name_bn": "বাঞ্ছারামপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 4
+    "bbs_code": 4,
+    "latitude": 23.7783,
+    "longitude": 90.8083,
+    "formed_year": 1983
   },
   {
     "id": 324,
     "district_id": 40,
     "name_en": "Bijoynagar Upazila",
     "name_bn": "বিজয়নগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 7
+    "bbs_code": 7,
+    "latitude": 24.0217,
+    "longitude": 91.28,
+    "formed_year": 2010
   },
   {
     "id": 325,
     "district_id": 40,
     "name_en": "Brahmanbaria Sadar Upazila",
     "name_bn": "ব্রাহ্মণবাড়িয়া সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 13
+    "bbs_code": 13,
+    "latitude": 23.9528,
+    "longitude": 91.1167,
+    "formed_year": 1984
   },
   {
     "id": 326,
     "district_id": 40,
     "name_en": "Ashuganj Upazila",
     "name_bn": "আশুগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 33
+    "bbs_code": 33,
+    "latitude": 24.0291,
+    "longitude": 91.0048,
+    "formed_year": 2000
   },
   {
     "id": 327,
     "district_id": 40,
     "name_en": "Kasba Upazila",
     "name_bn": "কসবা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 63
+    "bbs_code": 63,
+    "latitude": 23.733,
+    "longitude": 91.167,
+    "formed_year": 1983
   },
   {
     "id": 328,
     "district_id": 40,
     "name_en": "Nabinagar Upazila",
     "name_bn": "নবীনগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 85
+    "bbs_code": 85,
+    "latitude": 23.883,
+    "longitude": 90.983,
+    "formed_year": 1983
   },
   {
     "id": 329,
     "district_id": 40,
     "name_en": "Nasirnagar Upazila",
     "name_bn": "নাসিরনগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 90
+    "bbs_code": 90,
+    "latitude": 24.2067,
+    "longitude": 91.21,
+    "formed_year": 1983
   },
   {
     "id": 330,
     "district_id": 40,
     "name_en": "Sarail Upazila",
     "name_bn": "সরাইল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 24.1183,
+    "longitude": 91.125,
+    "formed_year": 1982
   },
   {
     "id": 331,
     "district_id": 41,
     "name_en": "Chandpur Sadar Upazila",
     "name_bn": "চাঁদপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 22
+    "bbs_code": 22,
+    "latitude": 23.226,
+    "longitude": 90.661,
+    "formed_year": 1984
   },
   {
     "id": 332,
     "district_id": 41,
     "name_en": "Faridgonj Upazila",
     "name_bn": "ফরিদগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 45
+    "bbs_code": 45,
+    "latitude": 23.125,
+    "longitude": 90.7483,
+    "formed_year": 1982
   },
   {
     "id": 333,
     "district_id": 41,
     "name_en": "Haimchar Upazila",
     "name_bn": "হাইমচর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 23.067,
+    "longitude": 90.6383,
+    "formed_year": 1984
   },
   {
     "id": 334,
     "district_id": 41,
     "name_en": "Hajiganj Upazila",
     "name_bn": "হাজীগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 49
+    "bbs_code": 49,
+    "latitude": 23.25,
+    "longitude": 90.85,
+    "formed_year": 1983
   },
   {
     "id": 335,
     "district_id": 41,
     "name_en": "Kachua Upazila",
     "name_bn": "কচুয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 58
+    "bbs_code": 58,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 336,
     "district_id": 41,
     "name_en": "Matlab South Upazila",
     "name_bn": "উপজেলা মতলব দক্ষিণ,চাঁদপুর",
-    "formed_year": null,
-    "bbs_code": 76
+    "bbs_code": 76,
+    "latitude": 23.35,
+    "longitude": 90.7083,
+    "formed_year": 2000
   },
   {
     "id": 337,
     "district_id": 41,
     "name_en": "Matlab North Upazila",
     "name_bn": "মতলব উত্তর",
-    "formed_year": null,
-    "bbs_code": 79
+    "bbs_code": 79,
+    "latitude": 23.433,
+    "longitude": 90.633,
+    "formed_year": 2000
   },
   {
     "id": 338,
     "district_id": 41,
     "name_en": "Shahrasti Upazila",
     "name_bn": "শাহরাস্তি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 95
+    "bbs_code": 95,
+    "latitude": 23.2217,
+    "longitude": 90.95,
+    "formed_year": 1983
   },
   {
     "id": 339,
     "district_id": 42,
     "name_en": "Chakaria Upazila",
     "name_bn": "চকরিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 16
+    "bbs_code": 16,
+    "latitude": 21.7625,
+    "longitude": 92.0756,
+    "formed_year": 1983
   },
   {
     "id": 340,
     "district_id": 42,
     "name_en": "Coxsbazar Sadar Upazila",
     "name_bn": "কক্সবাজার সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 24
+    "bbs_code": 24,
+    "latitude": 21.45,
+    "longitude": 91.9833,
+    "formed_year": 1983
   },
   {
     "id": 341,
     "district_id": 42,
     "name_en": "Kutubdia Upazila",
     "name_bn": "কুতুবদিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 45
+    "bbs_code": 45,
+    "latitude": 21.817,
+    "longitude": 91.8583,
+    "formed_year": 1983
   },
   {
     "id": 342,
     "district_id": 42,
     "name_en": "Moheshkhali Upazila",
     "name_bn": "মহেশখালী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 49
+    "bbs_code": 49,
+    "latitude": 21.55,
+    "longitude": 91.95,
+    "formed_year": 1983
   },
   {
     "id": 343,
     "district_id": 42,
     "name_en": "Pekua Upazila",
     "name_bn": "পেকুয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 56
+    "bbs_code": 56,
+    "latitude": 21.8266,
+    "longitude": 91.9689,
+    "formed_year": 2002
   },
   {
     "id": 344,
     "district_id": 42,
     "name_en": "Ramu Upazila",
     "name_bn": "রামু উপজেলা",
-    "formed_year": null,
-    "bbs_code": 66
+    "bbs_code": 66,
+    "latitude": 21.4583,
+    "longitude": 92.1,
+    "formed_year": 1983
   },
   {
     "id": 345,
     "district_id": 42,
     "name_en": "Teknaf Upazila",
     "name_bn": "টেকনাফ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 90
+    "bbs_code": 90,
+    "latitude": 20.867,
+    "longitude": 92.3,
+    "formed_year": 1983
   },
   {
     "id": 346,
     "district_id": 42,
     "name_en": "Ukhiya Upazila",
     "name_bn": "উখিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 21.2833,
+    "longitude": 92.1,
+    "formed_year": 1983
   },
   {
     "id": 347,
     "district_id": 42,
     "name_en": "Eidgaon Upazila",
     "name_bn": "ঈদগাঁও উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 21.5529,
+    "longitude": 92.0721,
+    "formed_year": 2021
   },
   {
     "id": 348,
     "district_id": 43,
     "name_en": "Chhagalnaiya Upazila",
     "name_bn": "ছাগলনাইয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 14
+    "bbs_code": 14,
+    "latitude": 23.0367,
+    "longitude": 91.52,
+    "formed_year": 1983
   },
   {
     "id": 349,
     "district_id": 43,
     "name_en": "Daganbhuiyan Upazila",
     "name_bn": "দাগনভূঞা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 25
+    "bbs_code": 25,
+    "latitude": 22.9383,
+    "longitude": 91.305,
+    "formed_year": 1983
   },
   {
     "id": 350,
     "district_id": 43,
     "name_en": "Feni Sadar Upazila",
     "name_bn": "ফেনী সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 29
+    "bbs_code": 29,
+    "latitude": 23.0167,
+    "longitude": 91.3917,
+    "formed_year": 1984
   },
   {
     "id": 351,
     "district_id": 43,
     "name_en": "Fulgazi Upazila",
     "name_bn": "ফুলগাজী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 41
+    "bbs_code": 41,
+    "latitude": 23.133,
+    "longitude": 91.433,
+    "formed_year": 2002
   },
   {
     "id": 352,
     "district_id": 43,
     "name_en": "Parshuram Upazila",
     "name_bn": "পরশুরাম উপজেলা",
-    "formed_year": null,
-    "bbs_code": 51
+    "bbs_code": 51,
+    "latitude": 23.217,
+    "longitude": 91.4417,
+    "formed_year": 1983
   },
   {
     "id": 353,
     "district_id": 43,
     "name_en": "Sonagazi Upazila",
     "name_bn": "সোনাগাজী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 22.8576,
+    "longitude": 91.3956,
+    "formed_year": 1983
   },
   {
     "id": 354,
     "district_id": 44,
     "name_en": "Kamalnagar Upazila",
     "name_bn": "কমলনগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 33
+    "bbs_code": 33,
+    "latitude": 22.73,
+    "longitude": 90.88,
+    "formed_year": 2006
   },
   {
     "id": 355,
     "district_id": 44,
     "name_en": "Lakshmipur Sadar Upazila",
     "name_bn": "লক্ষ্মীপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 43
+    "bbs_code": 43,
+    "latitude": 22.95,
+    "longitude": 90.825,
+    "formed_year": 1984
   },
   {
     "id": 356,
     "district_id": 44,
     "name_en": "Raipur Upazila",
     "name_bn": "রায়পুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 58
+    "bbs_code": 58,
+    "latitude": 23.033,
+    "longitude": 90.775,
+    "formed_year": 1983
   },
   {
     "id": 357,
     "district_id": 44,
     "name_en": "Ramganj Upazila",
     "name_bn": "রামগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 65
+    "bbs_code": 65,
+    "latitude": 23.105,
+    "longitude": 90.875,
+    "formed_year": 1983
   },
   {
     "id": 358,
     "district_id": 44,
     "name_en": "Ramgati Upazila",
     "name_bn": "রামগতি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 73
+    "bbs_code": 73,
+    "latitude": 22.605,
+    "longitude": 90.9967,
+    "formed_year": 1983
   },
   {
     "id": 359,
     "district_id": 44,
     "name_en": "Chandraganj Upazila",
     "name_bn": "চন্দ্রগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 14
+    "bbs_code": 14,
+    "latitude": 22.9542,
+    "longitude": 90.9978,
+    "formed_year": 2026
   },
   {
     "id": 360,
     "district_id": 45,
     "name_en": "Akkelpur Upazila",
     "name_bn": "আক্কেলপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 13
+    "bbs_code": 13,
+    "latitude": 24.975,
+    "longitude": 89.02,
+    "formed_year": 1983
   },
   {
     "id": 361,
     "district_id": 45,
     "name_en": "Joypurhat Sadar Upazila",
     "name_bn": "জয়পুরহাট সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 25.1,
+    "longitude": 89.0333,
+    "formed_year": 1984
   },
   {
     "id": 362,
     "district_id": 45,
     "name_en": "Kalai Upazila",
     "name_bn": "কালাই উপজেলা",
-    "formed_year": null,
-    "bbs_code": 58
+    "bbs_code": 58,
+    "latitude": 25.0583,
+    "longitude": 89.1833,
+    "formed_year": 1984
   },
   {
     "id": 363,
     "district_id": 45,
     "name_en": "Panchbibi Upazila",
     "name_bn": "পাঁচবিবি উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 25.1958,
+    "longitude": 89.0208,
+    "formed_year": 1982
   },
   {
     "id": 364,
     "district_id": 45,
     "name_en": "Khetlal Upazila",
     "name_bn": "ক্ষেতলাল উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 25.025,
+    "longitude": 89.133,
+    "formed_year": 1983
   },
   {
     "id": 365,
     "district_id": 46,
     "name_en": "Atrai Upazila",
     "name_bn": "আত্রাই উপজেলা",
-    "formed_year": null,
-    "bbs_code": 3
+    "bbs_code": 3,
+    "latitude": 24.6133,
+    "longitude": 88.97,
+    "formed_year": 1983
   },
   {
     "id": 366,
     "district_id": 46,
     "name_en": "Dhamoirhat Upazila",
     "name_bn": "ধামইরহাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 28
+    "bbs_code": 28,
+    "latitude": 25.1444,
+    "longitude": 88.8611,
+    "formed_year": 1983
   },
   {
     "id": 367,
     "district_id": 46,
     "name_en": "Manda Upazila",
     "name_bn": "মান্দা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 24.775,
+    "longitude": 88.6694,
+    "formed_year": 1987
   },
   {
     "id": 368,
     "district_id": 46,
     "name_en": "Mohadevpur Upazila",
     "name_bn": "মহাদেবপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 50
+    "bbs_code": 50,
+    "latitude": 24.9183,
+    "longitude": 88.7483,
+    "formed_year": 1983
   },
   {
     "id": 369,
     "district_id": 46,
     "name_en": "Naogaon Sadar Upazila",
     "name_bn": "নওগাঁ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 60
+    "bbs_code": 60,
+    "latitude": 24.8042,
+    "longitude": 88.95,
+    "formed_year": 1984
   },
   {
     "id": 370,
     "district_id": 46,
     "name_en": "Niamatpur Upazila",
     "name_bn": "নিয়ামতপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 69
+    "bbs_code": 69,
+    "latitude": 24.8583,
+    "longitude": 88.5667,
+    "formed_year": 1983
   },
   {
     "id": 371,
     "district_id": 46,
     "name_en": "Patnitala Upazila",
     "name_bn": "পত্নীতলা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 75
+    "bbs_code": 75,
+    "latitude": 25.05,
+    "longitude": 88.7333,
+    "formed_year": 1983
   },
   {
     "id": 372,
     "district_id": 46,
     "name_en": "Raninagar Upazila",
     "name_bn": "রাণীনগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 85
+    "bbs_code": 85,
+    "latitude": 24.7333,
+    "longitude": 88.975,
+    "formed_year": 1983
   },
   {
     "id": 373,
     "district_id": 46,
     "name_en": "Sapahar Upazila",
     "name_bn": "সাপাহার উপজেলা",
-    "formed_year": null,
-    "bbs_code": 86
+    "bbs_code": 86,
+    "latitude": 25.125,
+    "longitude": 88.5819,
+    "formed_year": 1985
   },
   {
     "id": 374,
     "district_id": 46,
     "name_en": "Badalgachi Upazila",
     "name_bn": "বদলগাছী উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 24.967,
+    "longitude": 88.9,
+    "formed_year": 1983
   },
   {
     "id": 375,
     "district_id": 46,
     "name_en": "Porsha Upazila",
     "name_bn": "পোরশা উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 25.025,
+    "longitude": 88.4833,
+    "formed_year": 1984
   },
   {
     "id": 376,
     "district_id": 47,
     "name_en": "Bagatipara Upazila",
     "name_bn": "বাগাতিপাড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 9
+    "bbs_code": 9,
+    "latitude": 24.33,
+    "longitude": 88.945,
+    "formed_year": 1984
   },
   {
     "id": 377,
     "district_id": 47,
     "name_en": "Baraigram Upazila",
     "name_bn": "বড়াইগ্রাম উপজেলা",
-    "formed_year": null,
-    "bbs_code": 15
+    "bbs_code": 15,
+    "latitude": 24.3083,
+    "longitude": 89.17,
+    "formed_year": 1983
   },
   {
     "id": 378,
     "district_id": 47,
     "name_en": "Gurudaspur Upazila",
     "name_bn": "গুরুদাসপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 41
+    "bbs_code": 41,
+    "latitude": 24.3667,
+    "longitude": 89.25,
+    "formed_year": 1984
   },
   {
     "id": 379,
     "district_id": 47,
     "name_en": "Lalpur Upazila",
     "name_bn": "লালপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 24.1833,
+    "longitude": 88.975,
+    "formed_year": 1983
   },
   {
     "id": 380,
     "district_id": 47,
     "name_en": "Natore Sadar Upazila",
     "name_bn": "নাটোর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 63
+    "bbs_code": 63,
+    "latitude": 24.4139,
+    "longitude": 88.93,
+    "formed_year": 1984
   },
   {
     "id": 381,
     "district_id": 47,
     "name_en": "Singra Upazila",
     "name_bn": "সিংড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 91
+    "bbs_code": 91,
+    "latitude": 24.5,
+    "longitude": 89.133,
+    "formed_year": 1983
   },
   {
     "id": 382,
     "district_id": 47,
     "name_en": "Naldanga Upazila",
     "name_bn": "নলডাঙ্গা উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 24.5,
+    "longitude": 88.95,
+    "formed_year": 2013
   },
   {
     "id": 383,
     "district_id": 48,
     "name_en": "Bholahat Upazila",
     "name_bn": "ভোলাহাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 18
+    "bbs_code": 18,
+    "latitude": 24.9458,
+    "longitude": 88.2278,
+    "formed_year": 1984
   },
   {
     "id": 384,
     "district_id": 48,
     "name_en": "Gomostapur Upazila",
     "name_bn": "গোমস্তাপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 37
+    "bbs_code": 37,
+    "latitude": 24.775,
+    "longitude": 88.2833,
+    "formed_year": 1983
   },
   {
     "id": 385,
     "district_id": 48,
     "name_en": "Nachol Upazila",
     "name_bn": "নাচোল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 56
+    "bbs_code": 56,
+    "latitude": 24.7292,
+    "longitude": 88.4194,
+    "formed_year": 1984
   },
   {
     "id": 386,
     "district_id": 48,
     "name_en": "Chapainawabganj Sadar Upazila",
     "name_bn": "চাঁপাইনবাবগঞ্জ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 66
+    "bbs_code": 66,
+    "latitude": 24.6,
+    "longitude": 88.267,
+    "formed_year": 1984
   },
   {
     "id": 387,
     "district_id": 48,
     "name_en": "Shibganj Upazila",
     "name_bn": "শিবগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 88
+    "bbs_code": 88,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 388,
     "district_id": 49,
     "name_en": "Belkuchi Upazila",
     "name_bn": "বেলকুচি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 11
+    "bbs_code": 11,
+    "latitude": 24.2917,
+    "longitude": 89.7,
+    "formed_year": 1983
   },
   {
     "id": 389,
     "district_id": 49,
     "name_en": "Chauhali Upazila",
     "name_bn": "চৌহালি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 27
+    "bbs_code": 27,
+    "latitude": 24.2117,
+    "longitude": 89.72,
+    "formed_year": 1984
   },
   {
     "id": 390,
     "district_id": 49,
     "name_en": "Kamarkhand Upazila",
     "name_bn": "কামারখন্দ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 44
+    "bbs_code": 44,
+    "latitude": 24.3667,
+    "longitude": 89.7042,
+    "formed_year": 1984
   },
   {
     "id": 391,
     "district_id": 49,
     "name_en": "Kazipur Upazila",
     "name_bn": "কাজীপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 50
+    "bbs_code": 50,
+    "latitude": 24.6417,
+    "longitude": 89.65,
+    "formed_year": 1984
   },
   {
     "id": 392,
     "district_id": 49,
     "name_en": "Raigonj Upazila",
     "name_bn": "রায়গঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 61
+    "bbs_code": 61,
+    "latitude": 24.5017,
+    "longitude": 89.535,
+    "formed_year": 1984
   },
   {
     "id": 393,
     "district_id": 49,
     "name_en": "Shahjadpur Upazila",
     "name_bn": "শাহজাদপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 67
+    "bbs_code": 67,
+    "latitude": 24.17,
+    "longitude": 89.5883,
+    "formed_year": 1982
   },
   {
     "id": 394,
     "district_id": 49,
     "name_en": "Sirajganj Sadar Upazila",
     "name_bn": "সিরাজগঞ্জ সদর",
-    "formed_year": null,
-    "bbs_code": 78
+    "bbs_code": 78,
+    "latitude": 24.4583,
+    "longitude": 89.7,
+    "formed_year": 1984
   },
   {
     "id": 395,
     "district_id": 49,
     "name_en": "Tarash Upazila",
     "name_bn": "তাড়াশ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 89
+    "bbs_code": 89,
+    "latitude": 24.433,
+    "longitude": 89.375,
+    "formed_year": 1983
   },
   {
     "id": 396,
     "district_id": 49,
     "name_en": "Ullapara Upazila",
     "name_bn": "উল্লাপাড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 24.32,
+    "longitude": 89.5667,
+    "formed_year": 1983
   },
   {
     "id": 397,
     "district_id": 50,
     "name_en": "Ajmiriganj Upazila",
     "name_bn": "আজমিরীগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 44
+    "bbs_code": 44,
+    "latitude": 24.5467,
+    "longitude": 91.25,
+    "formed_year": 1983
   },
   {
     "id": 398,
     "district_id": 50,
     "name_en": "Bahubal Upazila",
     "name_bn": "বাহুবল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 5
+    "bbs_code": 5,
+    "latitude": 24.355,
+    "longitude": 91.5417,
+    "formed_year": 1984
   },
   {
     "id": 399,
     "district_id": 50,
     "name_en": "Baniachong Upazila",
     "name_bn": "বানিয়াচং উপজেলা",
-    "formed_year": null,
-    "bbs_code": 11
+    "bbs_code": 11,
+    "latitude": 24.5417,
+    "longitude": 91.3333,
+    "formed_year": 1982
   },
   {
     "id": 400,
     "district_id": 50,
     "name_en": "Chunarughat Upazila",
     "name_bn": "চুনারুঘাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 26
+    "bbs_code": 26,
+    "latitude": 24.2083,
+    "longitude": 91.5217,
+    "formed_year": 1983
   },
   {
     "id": 401,
     "district_id": 50,
     "name_en": "Habiganj Sadar Upazila",
     "name_bn": "হবিগঞ্জ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 44
+    "bbs_code": 44,
+    "latitude": 24.375,
+    "longitude": 91.4167,
+    "formed_year": 1984
   },
   {
     "id": 402,
     "district_id": 50,
     "name_en": "Lakhai Upazila",
     "name_bn": "লাখাই উপজেলা",
-    "formed_year": null,
-    "bbs_code": 68
+    "bbs_code": 68,
+    "latitude": 24.2889,
+    "longitude": 91.2167,
+    "formed_year": 1983
   },
   {
     "id": 403,
     "district_id": 50,
     "name_en": "Madhabpur Upazila",
     "name_bn": "মাধবপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 71
+    "bbs_code": 71,
+    "latitude": 24.1033,
+    "longitude": 91.2917,
+    "formed_year": 1983
   },
   {
     "id": 404,
     "district_id": 50,
     "name_en": "Nabiganj Upazila",
     "name_bn": "নবীগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 77
+    "bbs_code": 77,
+    "latitude": 24.567,
+    "longitude": 91.5143,
+    "formed_year": 1983
   },
   {
     "id": 405,
     "district_id": 50,
     "name_en": "Shayestaganj Upazila",
     "name_bn": "শায়েস্তাগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 44
+    "bbs_code": 44,
+    "latitude": 24.2733,
+    "longitude": 91.4464,
+    "formed_year": 2017
   },
   {
     "id": 406,
     "district_id": 51,
     "name_en": "Barlekha Upazila",
     "name_bn": "বড়লেখা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 14
+    "bbs_code": 14,
+    "latitude": 24.7083,
+    "longitude": 92.2,
+    "formed_year": 1983
   },
   {
     "id": 407,
     "district_id": 51,
     "name_en": "Juri Upazila",
     "name_bn": "জুড়ী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 35
+    "bbs_code": 35,
+    "latitude": 24.5972,
+    "longitude": 92.1139,
+    "formed_year": 2005
   },
   {
     "id": 408,
     "district_id": 51,
     "name_en": "Kamolganj Upazila",
     "name_bn": "কমলগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 56
+    "bbs_code": 56,
+    "latitude": 24.34,
+    "longitude": 91.84,
+    "formed_year": 1983
   },
   {
     "id": 409,
     "district_id": 51,
     "name_en": "Kulaura Upazila",
     "name_bn": "কুলাউড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 65
+    "bbs_code": 65,
+    "latitude": 24.5167,
+    "longitude": 92.0333,
+    "formed_year": 1992
   },
   {
     "id": 410,
     "district_id": 51,
     "name_en": "Moulvibazar Sadar Upazila",
     "name_bn": "মৌলভীবাজার সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 74
+    "bbs_code": 74,
+    "latitude": 24.4778,
+    "longitude": 91.7667,
+    "formed_year": 1984
   },
   {
     "id": 411,
     "district_id": 51,
     "name_en": "Rajnagar Upazila",
     "name_bn": "রাজনগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 80
+    "bbs_code": 80,
+    "latitude": 24.5167,
+    "longitude": 91.8667,
+    "formed_year": 1984
   },
   {
     "id": 412,
     "district_id": 51,
     "name_en": "Sreemangal Upazila",
     "name_bn": "শ্রীমঙ্গল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 83
+    "bbs_code": 83,
+    "latitude": 24.3092,
+    "longitude": 91.7314,
+    "formed_year": 1982
   },
   {
     "id": 413,
     "district_id": 52,
     "name_en": "Bishwambarpur Upazila",
     "name_bn": "বিশ্বম্ভরপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 18
+    "bbs_code": 18,
+    "latitude": 25.1,
+    "longitude": 91.3,
+    "formed_year": 1983
   },
   {
     "id": 414,
     "district_id": 52,
     "name_en": "Chhatak Upazila",
     "name_bn": "ছাতক উপজেলা",
-    "formed_year": null,
-    "bbs_code": 23
+    "bbs_code": 23,
+    "latitude": 25.0417,
+    "longitude": 91.675,
+    "formed_year": 1982
   },
   {
     "id": 415,
     "district_id": 52,
     "name_en": "Derai Upazila",
     "name_bn": "দিরাই উপজেলা",
-    "formed_year": null,
-    "bbs_code": 29
+    "bbs_code": 29,
+    "latitude": 24.79,
+    "longitude": 91.35,
+    "formed_year": 1982
   },
   {
     "id": 416,
     "district_id": 52,
     "name_en": "Dharmapasha Upazila",
     "name_bn": "ধর্মপাশা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 32
+    "bbs_code": 32,
+    "latitude": 24.9,
+    "longitude": 91.0167,
+    "formed_year": 1983
   },
   {
     "id": 417,
     "district_id": 52,
     "name_en": "Dowarabazar Upazila",
     "name_bn": "দোয়ারাবাজার উপজেলা",
-    "formed_year": null,
-    "bbs_code": 33
+    "bbs_code": 33,
+    "latitude": 25.05,
+    "longitude": 91.5667,
+    "formed_year": 1985
   },
   {
     "id": 418,
     "district_id": 52,
     "name_en": "Jagannathpur Upazila",
     "name_bn": "জগন্নাথপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 24.7667,
+    "longitude": 91.55,
+    "formed_year": 1983
   },
   {
     "id": 419,
     "district_id": 52,
     "name_en": "Jamalganj Upazila",
     "name_bn": "জামালগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 50
+    "bbs_code": 50,
+    "latitude": 24.9833,
+    "longitude": 91.2333,
+    "formed_year": 1984
   },
   {
     "id": 420,
     "district_id": 52,
     "name_en": "Shalla Upazila",
     "name_bn": "শাল্লা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 86
+    "bbs_code": 86,
+    "latitude": 24.6264,
+    "longitude": 91.25,
+    "formed_year": 1983
   },
   {
     "id": 421,
     "district_id": 52,
     "name_en": "Sunamganj Sadar Upazila",
     "name_bn": "সুনামগঞ্জ সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 89
+    "bbs_code": 89,
+    "latitude": 25.067,
+    "longitude": 91.4,
+    "formed_year": 1984
   },
   {
     "id": 422,
     "district_id": 52,
     "name_en": "Tahirpur Upazila",
     "name_bn": "তাহিরপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 92
+    "bbs_code": 92,
+    "latitude": 25.0917,
+    "longitude": 91.175,
+    "formed_year": 1983
   },
   {
     "id": 423,
     "district_id": 52,
     "name_en": "Shantiganj Upazila",
     "name_bn": "শান্তিগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 24.9395,
+    "longitude": 91.4136,
+    "formed_year": 2006
   },
   {
     "id": 424,
     "district_id": 52,
     "name_en": "Madhyanagar Upazila",
     "name_bn": "মধ্যনগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 24.9,
+    "longitude": 91.0167,
+    "formed_year": 2021
   },
   {
     "id": 425,
     "district_id": 53,
     "name_en": "Phulchari Upazila",
     "name_bn": "ফুলছড়ি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 21
+    "bbs_code": 21,
+    "latitude": 25.1917,
+    "longitude": 89.6167,
+    "formed_year": 1984
   },
   {
     "id": 426,
     "district_id": 53,
     "name_en": "Gaibandha Sadar Upazila",
     "name_bn": "গাইবান্ধা সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 24
+    "bbs_code": 24,
+    "latitude": 25.325,
+    "longitude": 89.6283,
+    "formed_year": 1984
   },
   {
     "id": 427,
     "district_id": 53,
     "name_en": "Gobindaganj Upazila",
     "name_bn": "গোবিন্দগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 30
+    "bbs_code": 30,
+    "latitude": 25.1333,
+    "longitude": 89.3917,
+    "formed_year": 1984
   },
   {
     "id": 428,
     "district_id": 53,
     "name_en": "Palashbari Upazila",
     "name_bn": "পলাশবাড়ী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 67
+    "bbs_code": 67,
+    "latitude": 25.2833,
+    "longitude": 89.35,
+    "formed_year": 1983
   },
   {
     "id": 429,
     "district_id": 53,
     "name_en": "Sadullapur Upazila",
     "name_bn": "সাদুল্লাপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 82
+    "bbs_code": 82,
+    "latitude": 25.3833,
+    "longitude": 89.4667,
+    "formed_year": 1984
   },
   {
     "id": 430,
     "district_id": 53,
     "name_en": "Saghata Upazila",
     "name_bn": "সাঘাটা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 88
+    "bbs_code": 88,
+    "latitude": 25.1056,
+    "longitude": 89.5861,
+    "formed_year": 1983
   },
   {
     "id": 431,
     "district_id": 53,
     "name_en": "Sundarganj Upazila",
     "name_bn": "সুন্দরগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 91
+    "bbs_code": 91,
+    "latitude": 25.5583,
+    "longitude": 89.5,
+    "formed_year": 1984
   },
   {
     "id": 432,
     "district_id": 54,
     "name_en": "Bhurungamari Upazila",
     "name_bn": "ভূরুঙ্গামারী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 6
+    "bbs_code": 6,
+    "latitude": 26.125,
+    "longitude": 89.6833,
+    "formed_year": 1983
   },
   {
     "id": 433,
     "district_id": 54,
     "name_en": "Charrajibpur Upazila",
     "name_bn": "চর রাজিবপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 8
+    "bbs_code": 8,
+    "latitude": 25.4,
+    "longitude": 89.6917,
+    "formed_year": 1983
   },
   {
     "id": 434,
     "district_id": 54,
     "name_en": "Chilmari Upazila",
     "name_bn": "চিলমারী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 9
+    "bbs_code": 9,
+    "latitude": 25.567,
+    "longitude": 89.6917,
+    "formed_year": 1983
   },
   {
     "id": 435,
     "district_id": 54,
     "name_en": "Phulbari Upazila",
     "name_bn": "ফুলবাড়ী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 18
+    "bbs_code": 18,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 436,
     "district_id": 54,
     "name_en": "Kurigram Sadar Upazila",
     "name_bn": "কুড়িগ্রাম সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 52
+    "bbs_code": 52,
+    "latitude": 25.8167,
+    "longitude": 89.65,
+    "formed_year": 1984
   },
   {
     "id": 437,
     "district_id": 54,
     "name_en": "Nageshwari Upazila",
     "name_bn": "নাগেশ্বরী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 61
+    "bbs_code": 61,
+    "latitude": 25.9792,
+    "longitude": 89.7083,
+    "formed_year": 1984
   },
   {
     "id": 438,
     "district_id": 54,
     "name_en": "Rajarhat Upazila",
     "name_bn": "রাজারহাট উপজেলা",
-    "formed_year": null,
-    "bbs_code": 77
+    "bbs_code": 77,
+    "latitude": 25.8,
+    "longitude": 89.55,
+    "formed_year": 1983
   },
   {
     "id": 439,
     "district_id": 54,
     "name_en": "Rowmari Upazila",
     "name_bn": "রৌমারী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 79
+    "bbs_code": 79,
+    "latitude": 25.5625,
+    "longitude": 89.85,
+    "formed_year": 1983
   },
   {
     "id": 440,
     "district_id": 54,
     "name_en": "Ulipur Upazila",
     "name_bn": "উলিপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 25.6633,
+    "longitude": 89.633,
+    "formed_year": 1984
   },
   {
     "id": 441,
     "district_id": 55,
     "name_en": "Aditmari Upazila",
     "name_bn": "আদিতমারী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 2
+    "bbs_code": 2,
+    "latitude": 25.925,
+    "longitude": 89.35,
+    "formed_year": 1983
   },
   {
     "id": 442,
     "district_id": 55,
     "name_en": "Hatibandha Upazila",
     "name_bn": "হাতীবান্ধা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 33
+    "bbs_code": 33,
+    "latitude": 26.1125,
+    "longitude": 89.1333,
+    "formed_year": 1983
   },
   {
     "id": 443,
     "district_id": 55,
     "name_en": "Kaliganj Upazila",
     "name_bn": "কালীগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 39
+    "bbs_code": 39,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 444,
     "district_id": 55,
     "name_en": "Lalmonirhat Sadar Upazila",
     "name_bn": "লালমনিরহাট সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 55
+    "bbs_code": 55,
+    "latitude": 25.9153,
+    "longitude": 89.45,
+    "formed_year": 1984
   },
   {
     "id": 445,
     "district_id": 55,
     "name_en": "Patgram Upazila",
     "name_bn": "পাটগ্রাম উপজেলা",
-    "formed_year": null,
-    "bbs_code": 70
+    "bbs_code": 70,
+    "latitude": 26.35,
+    "longitude": 89.017,
+    "formed_year": 1984
   },
   {
     "id": 446,
     "district_id": 56,
     "name_en": "Domar Upazila",
     "name_bn": "ডোমার উপজেলা",
-    "formed_year": null,
-    "bbs_code": 15
+    "bbs_code": 15,
+    "latitude": 26.1,
+    "longitude": 88.8367,
+    "formed_year": 1984
   },
   {
     "id": 447,
     "district_id": 56,
     "name_en": "Jaldhaka Upazila",
     "name_bn": "জলঢাকা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 36
+    "bbs_code": 36,
+    "latitude": 26.0167,
+    "longitude": 89.025,
+    "formed_year": 1983
   },
   {
     "id": 448,
     "district_id": 56,
     "name_en": "Kishorganj Upazila",
     "name_bn": "কিশোরগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 45
+    "bbs_code": 45,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 449,
     "district_id": 56,
     "name_en": "Nilphamari Sadar Upazila",
     "name_bn": "নীলফামারী সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 64
+    "bbs_code": 64,
+    "latitude": 25.9417,
+    "longitude": 88.8444,
+    "formed_year": 1984
   },
   {
     "id": 450,
     "district_id": 56,
     "name_en": "Syedpur Upazila",
     "name_bn": "সৈয়দপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 85
+    "bbs_code": 85,
+    "latitude": 25.7783,
+    "longitude": 88.8917,
+    "formed_year": 1982
   },
   {
     "id": 451,
     "district_id": 56,
     "name_en": "Dimla Upazila",
     "name_bn": "ডিমলা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 12
+    "bbs_code": 12,
+    "latitude": 26.1283,
+    "longitude": 88.925,
+    "formed_year": 1983
   },
   {
     "id": 452,
     "district_id": 57,
     "name_en": "Atwari Upazila",
     "name_bn": "আটোয়ারী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 4
+    "bbs_code": 4,
+    "latitude": 26.3083,
+    "longitude": 88.4583,
+    "formed_year": 1983
   },
   {
     "id": 453,
     "district_id": 57,
     "name_en": "Boda Upazila",
     "name_bn": "বোদা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 25
+    "bbs_code": 25,
+    "latitude": 26.1986,
+    "longitude": 88.5556,
+    "formed_year": 1982
   },
   {
     "id": 454,
     "district_id": 57,
     "name_en": "Debiganj Upazila",
     "name_bn": "দেবীগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 34
+    "bbs_code": 34,
+    "latitude": 26.1183,
+    "longitude": 88.76,
+    "formed_year": 1983
   },
   {
     "id": 455,
     "district_id": 57,
     "name_en": "Panchagarh Sadar Upazila",
     "name_bn": "পঞ্চগড় সদর",
-    "formed_year": null,
-    "bbs_code": 73
+    "bbs_code": 73,
+    "latitude": 26.3347,
+    "longitude": 88.5583,
+    "formed_year": 1984
   },
   {
     "id": 456,
     "district_id": 57,
     "name_en": "Tetulia Upazila",
     "name_bn": "তেঁতুলিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 90
+    "bbs_code": 90,
+    "latitude": 26.483,
+    "longitude": 88.35,
+    "formed_year": 1983
   },
   {
     "id": 457,
     "district_id": 58,
     "name_en": "Baliadangi Upazila",
     "name_bn": "বালিয়াডাঙ্গী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 8
+    "bbs_code": 8,
+    "latitude": 26.1,
+    "longitude": 88.275,
+    "formed_year": 1983
   },
   {
     "id": 458,
     "district_id": 58,
     "name_en": "Haripur Upazila",
     "name_bn": "হরিপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 51
+    "bbs_code": 51,
+    "latitude": 25.8083,
+    "longitude": 88.1417,
+    "formed_year": 1983
   },
   {
     "id": 459,
     "district_id": 58,
     "name_en": "Pirganj Upazila",
     "name_bn": "পীরগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 82
+    "bbs_code": 82,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 460,
     "district_id": 58,
     "name_en": "Ranisankail Upazila",
     "name_bn": "রাণীশংকৈল উপজেলা",
-    "formed_year": null,
-    "bbs_code": 86
+    "bbs_code": 86,
+    "latitude": 25.8883,
+    "longitude": 88.2517,
+    "formed_year": 1983
   },
   {
     "id": 461,
     "district_id": 58,
     "name_en": "Thakurgaon Sadar Upazila",
     "name_bn": "ঠাকুরগাঁও সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 94
+    "bbs_code": 94,
+    "latitude": 26.02,
+    "longitude": 88.467,
+    "formed_year": 1984
   },
   {
     "id": 462,
     "district_id": 58,
     "name_en": "Bhulli Upazila",
     "name_bn": "ভূল্লী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 15
+    "bbs_code": 15,
+    "latitude": 26.1282,
+    "longitude": 88.5362,
+    "formed_year": 2026
   },
   {
     "id": 463,
     "district_id": 58,
     "name_en": "Ruhia Upazila",
     "name_bn": "রুহিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 89
+    "bbs_code": 89,
+    "latitude": 26.169,
+    "longitude": 88.4081,
+    "formed_year": 2026
   },
   {
     "id": 464,
     "district_id": 59,
     "name_en": "Atpara Upazila",
     "name_bn": "আটপাড়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 4
+    "bbs_code": 4,
+    "latitude": 24.8109,
+    "longitude": 90.8608,
+    "formed_year": 1983
   },
   {
     "id": 465,
     "district_id": 59,
     "name_en": "Barhatta Upazila",
     "name_bn": "বারহাট্টা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 9
+    "bbs_code": 9,
+    "latitude": 24.9,
+    "longitude": 90.875,
+    "formed_year": 1983
   },
   {
     "id": 466,
     "district_id": 59,
     "name_en": "Durgapur Upazila",
     "name_bn": "দুর্গাপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 18
+    "bbs_code": 18,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 467,
     "district_id": 59,
     "name_en": "Khaliajuri Upazila",
     "name_bn": "খালিয়াজুরী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 38
+    "bbs_code": 38,
+    "latitude": 24.7,
+    "longitude": 91.125,
+    "formed_year": 1983
   },
   {
     "id": 468,
     "district_id": 59,
     "name_en": "Kalmakanda Upazila",
     "name_bn": "কলমাকান্দা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 40
+    "bbs_code": 40,
+    "latitude": 25.0833,
+    "longitude": 90.8917,
+    "formed_year": 1983
   },
   {
     "id": 469,
     "district_id": 59,
     "name_en": "Kendua Upazila",
     "name_bn": "কেন্দুয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 24.65,
+    "longitude": 90.8417,
+    "formed_year": 1983
   },
   {
     "id": 470,
     "district_id": 59,
     "name_en": "Madan Upazila",
     "name_bn": "মদন উপজেলা",
-    "formed_year": null,
-    "bbs_code": 56
+    "bbs_code": 56,
+    "latitude": 24.7167,
+    "longitude": 90.9667,
+    "formed_year": 1983
   },
   {
     "id": 471,
     "district_id": 59,
     "name_en": "Mohongonj Upazila",
     "name_bn": "মোহনগঞ্জ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 63
+    "bbs_code": 63,
+    "latitude": 24.8667,
+    "longitude": 90.9667,
+    "formed_year": 1982
   },
   {
     "id": 472,
     "district_id": 59,
     "name_en": "Netrokona Sadar Upazila",
     "name_bn": "নেত্রকোণা সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 74
+    "bbs_code": 74,
+    "latitude": 24.875,
+    "longitude": 90.7333,
+    "formed_year": 1983
   },
   {
     "id": 473,
     "district_id": 59,
     "name_en": "Purbadhala Upazila",
     "name_bn": "পূর্বধলা উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 24.9333,
+    "longitude": 90.6028,
+    "formed_year": 1983
   },
   {
     "id": 474,
     "district_id": 60,
     "name_en": "Jhenaigati Upazila",
     "name_bn": "ঝিনাইগাতী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 37
+    "bbs_code": 37,
+    "latitude": 25.1833,
+    "longitude": 90.0667,
+    "formed_year": 1983
   },
   {
     "id": 475,
     "district_id": 60,
     "name_en": "Nokla Upazila",
     "name_bn": "নকলা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 67
+    "bbs_code": 67,
+    "latitude": 24.9833,
+    "longitude": 90.1833,
+    "formed_year": 1983
   },
   {
     "id": 476,
     "district_id": 60,
     "name_en": "Nalitabari Upazila",
     "name_bn": "নালিতাবাড়ী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 70
+    "bbs_code": 70,
+    "latitude": 25.0833,
+    "longitude": 90.1954,
+    "formed_year": 1983
   },
   {
     "id": 477,
     "district_id": 60,
     "name_en": "Sherpur Sadar Upazila",
     "name_bn": "শেরপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 88
+    "bbs_code": 88,
+    "latitude": 25,
+    "longitude": 90.017,
+    "formed_year": 1984
   },
   {
     "id": 478,
     "district_id": 60,
     "name_en": "Sreebordi Upazila",
     "name_bn": "শ্রীবরদী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 90
+    "bbs_code": 90,
+    "latitude": 25.15,
+    "longitude": 89.9033,
+    "formed_year": 1982
   },
   {
     "id": 479,
     "district_id": 61,
     "name_en": "Amtali Upazila",
     "name_bn": "আমতলী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 9
+    "bbs_code": 9,
+    "latitude": 22.1294,
+    "longitude": 90.2289,
+    "formed_year": 1982
   },
   {
     "id": 480,
     "district_id": 61,
     "name_en": "Bamna Upazila",
     "name_bn": "বামনা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 19
+    "bbs_code": 19,
+    "latitude": 22.3017,
+    "longitude": 90.1,
+    "formed_year": 1983
   },
   {
     "id": 481,
     "district_id": 61,
     "name_en": "Barguna Sadar Upazila",
     "name_bn": "বরগুনা সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 28
+    "bbs_code": 28,
+    "latitude": 22.15,
+    "longitude": 90.1267,
+    "formed_year": 1984
   },
   {
     "id": 482,
     "district_id": 61,
     "name_en": "Betagi Upazila",
     "name_bn": "বেতাগী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": 22.4167,
+    "longitude": 90.1681,
+    "formed_year": 1983
   },
   {
     "id": 483,
     "district_id": 61,
     "name_en": "Pathorghata Upazila",
     "name_bn": "পাথরঘাটা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 85
+    "bbs_code": 85,
+    "latitude": 22.045,
+    "longitude": 89.9683,
+    "formed_year": 1983
   },
   {
     "id": 484,
     "district_id": 61,
     "name_en": "Taltali Upazila",
     "name_bn": "তালতলী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 90
+    "bbs_code": 90,
+    "latitude": 21.985,
+    "longitude": 90.085,
+    "formed_year": 2012
   },
   {
     "id": 485,
     "district_id": 62,
     "name_en": "Bhola Sadar Upazila",
     "name_bn": "ভোলা সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 18
+    "bbs_code": 18,
+    "latitude": 22.686,
+    "longitude": 90.638,
+    "formed_year": 1984
   },
   {
     "id": 486,
     "district_id": 62,
     "name_en": "Borhanuddin Upazila",
     "name_bn": "বোরহানউদ্দিন উপজেলা",
-    "formed_year": null,
-    "bbs_code": 21
+    "bbs_code": 21,
+    "latitude": 22.5,
+    "longitude": 90.7217,
+    "formed_year": 1983
   },
   {
     "id": 487,
     "district_id": 62,
     "name_en": "Doulatkhan Upazila",
     "name_bn": "দৌলতখান উপজেলা",
-    "formed_year": null,
-    "bbs_code": 29
+    "bbs_code": 29,
+    "latitude": 22.6067,
+    "longitude": 90.735,
+    "formed_year": 1983
   },
   {
     "id": 488,
     "district_id": 62,
     "name_en": "Lalmohan Upazila",
     "name_bn": "লালমোহন উপজেলা",
-    "formed_year": null,
-    "bbs_code": 54
+    "bbs_code": 54,
+    "latitude": 22.3211,
+    "longitude": 90.7472,
+    "formed_year": 1983
   },
   {
     "id": 489,
     "district_id": 62,
     "name_en": "Monpura Upazila",
     "name_bn": "মনপুরা উপজেলা",
-    "formed_year": null,
-    "bbs_code": 65
+    "bbs_code": 65,
+    "latitude": 22.2986,
+    "longitude": 90.9792,
+    "formed_year": 1983
   },
   {
     "id": 490,
     "district_id": 62,
     "name_en": "Tazumuddin Upazila",
     "name_bn": "তজুমদ্দিন উপজেলা",
-    "formed_year": null,
-    "bbs_code": 91
+    "bbs_code": 91,
+    "latitude": 22.417,
+    "longitude": 90.8483,
+    "formed_year": 1983
   },
   {
     "id": 491,
     "district_id": 62,
     "name_en": "Charfesson Upazila",
     "name_bn": "চরফ্যাশন উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 22.185,
+    "longitude": 90.7633,
+    "formed_year": 1982
   },
   {
     "id": 492,
     "district_id": 63,
     "name_en": "Jhalakathi Sadar Upazila",
     "name_bn": "ঝালকাঠি সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 40
+    "bbs_code": 40,
+    "latitude": 22.6431,
+    "longitude": 90.2,
+    "formed_year": 1984
   },
   {
     "id": 493,
     "district_id": 63,
     "name_en": "Nalchity Upazila",
     "name_bn": "নলছিটি উপজেলা",
-    "formed_year": null,
-    "bbs_code": 73
+    "bbs_code": 73,
+    "latitude": 22.6217,
+    "longitude": 90.27,
+    "formed_year": 1983
   },
   {
     "id": 494,
     "district_id": 63,
     "name_en": "Kathalia Upazila",
     "name_bn": "কাঠালিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 43
+    "bbs_code": 43,
+    "latitude": 22.4,
+    "longitude": 90.125,
+    "formed_year": 1986
   },
   {
     "id": 495,
     "district_id": 63,
     "name_en": "Rajapur Upazila",
     "name_bn": "রাজাপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 22.6667,
+    "longitude": 90.1417,
+    "formed_year": 1983
   },
   {
     "id": 496,
     "district_id": 64,
     "name_en": "Bhandaria Upazila",
     "name_bn": "ভান্ডারিয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 14
+    "bbs_code": 14,
+    "latitude": 22.4883,
+    "longitude": 90.0733,
+    "formed_year": 1983
   },
   {
     "id": 497,
     "district_id": 64,
     "name_en": "Kawkhali Upazila",
     "name_bn": "কাউখালী উপজেলা",
-    "formed_year": null,
-    "bbs_code": 47
+    "bbs_code": 47,
+    "latitude": null,
+    "longitude": null,
+    "formed_year": null
   },
   {
     "id": 498,
     "district_id": 64,
     "name_en": "Mathbaria Upazila",
     "name_bn": "মঠবাড়ীয়া উপজেলা",
-    "formed_year": null,
-    "bbs_code": 58
+    "bbs_code": 58,
+    "latitude": 22.2869,
+    "longitude": 89.9667,
+    "formed_year": 1982
   },
   {
     "id": 499,
     "district_id": 64,
     "name_en": "Nazirpur Upazila",
     "name_bn": "নাজিরপুর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 76
+    "bbs_code": 76,
+    "latitude": 22.7461,
+    "longitude": 89.9678,
+    "formed_year": 1983
   },
   {
     "id": 500,
     "district_id": 64,
     "name_en": "Pirojpur Sadar Upazila",
     "name_bn": "পিরোজপুর সদর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 80
+    "bbs_code": 80,
+    "latitude": 22.5778,
+    "longitude": 89.99,
+    "formed_year": 1983
   },
   {
     "id": 501,
     "district_id": 64,
     "name_en": "Nesarabad Upazila",
     "name_bn": "নেছারাবাদ উপজেলা",
-    "formed_year": null,
-    "bbs_code": 87
+    "bbs_code": 87,
+    "latitude": 22.7472,
+    "longitude": 90.1036,
+    "formed_year": 1983
   },
   {
     "id": 502,
     "district_id": 64,
     "name_en": "Zianagar Upazila",
     "name_bn": "জিয়ানগর উপজেলা",
-    "formed_year": null,
-    "bbs_code": 90
+    "bbs_code": 90,
+    "latitude": 22.4805,
+    "longitude": 89.9604,
+    "formed_year": 2002
   },
   {
     "id": 503,
     "district_id": 42,
     "name_en": "Matamuhuri Upazila",
     "name_bn": "মাতামুহুরী উপজেলা",
-    "formed_year": "2026",
-    "bbs_code": null
+    "bbs_code": null,
+    "latitude": 21.7328,
+    "longitude": 91.9539,
+    "formed_year": 2026
   }
 ]
