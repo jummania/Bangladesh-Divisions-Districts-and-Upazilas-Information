@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name_en": "Dhaka",
+    "name_bn": "ঢাকা",
+    "cluster_id": 10,
+    "bbs_code": 30,
+    "latitude": "23.81033200",
+    "longitude": "90.41251800",
+    "formed_year": 1829
+  },
+  {
+    "id": 2,
+    "name_en": "Chattogram",
+    "name_bn": "চট্টগ্রাম",
+    "cluster_id": 12,
+    "bbs_code": 20,
+    "latitude": "22.35685100",
+    "longitude": "91.78318200",
+    "formed_year": 1829
+  },
+  {
+    "id": 3,
+    "name_en": "Rajshahi",
+    "name_bn": "রাজশাহী",
+    "cluster_id": 13,
+    "bbs_code": 50,
+    "latitude": "24.36358900",
+    "longitude": "88.62413500",
+    "formed_year": 1829
+  },
+  {
+    "id": 4,
+    "name_en": "Khulna",
+    "name_bn": "খুলনা",
+    "cluster_id": 11,
+    "bbs_code": 40,
+    "latitude": "22.84564100",
+    "longitude": "89.54032800",
+    "formed_year": 1960
+  },
+  {
+    "id": 5,
+    "name_en": "Barishal",
+    "name_bn": "বরিশাল",
+    "cluster_id": 17,
+    "bbs_code": 10,
+    "latitude": "22.70100200",
+    "longitude": "90.35345100",
+    "formed_year": 1993
+  },
+  {
+    "id": 6,
+    "name_en": "Sylhet",
+    "name_bn": "সিলেট",
+    "cluster_id": 14,
+    "bbs_code": 70,
+    "latitude": "24.89492900",
+    "longitude": "91.86870600",
+    "formed_year": 1995
+  },
+  {
+    "id": 7,
+    "name_en": "Rangpur",
+    "name_bn": "রংপুর",
+    "cluster_id": 15,
+    "bbs_code": 55,
+    "latitude": "25.74389200",
+    "longitude": "89.27522700",
+    "formed_year": 2010
+  },
+  {
+    "id": 8,
+    "name_en": "Mymensingh",
+    "name_bn": "ময়মনসিংহ",
+    "cluster_id": 16,
+    "bbs_code": 45,
+    "latitude": "24.74714900",
+    "longitude": "90.42027300",
+    "formed_year": 2015
+  }
+]
